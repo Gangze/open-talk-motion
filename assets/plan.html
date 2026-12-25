@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>这句话，怎么拍？ · Open Talk Motion</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:light}body{margin:0;background:#f2f4f0;color:#142a23;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+h1,h2,p,dl,dd,ol,ul{margin:0}button,textarea,select{min-width:0;font:inherit;color:inherit}button,select{border:1px solid #d3e0d9;background:white;border-radius:9px;cursor:pointer;line-height:1.45;padding:9px 13px;font-size:14px}button:hover:enabled,select:hover{background:#ecf8f1;border-color:#94c6ad}button:disabled{opacity:.53;cursor:default}
+a{color:#087454;text-decoration:none}a:hover{text-decoration:underline}:focus-visible{outline:3px solid #24a87a;outline-offset:3px}
+header,.row,.tools,.nav,.tagline,.line,.chips{display:flex;align-items:center}header,.row{justify-content:space-between;gap:12px}header{background:#10251f;color:white;min-height:68px;padding:13px 4vw}
+header a{font-size:14px;color:#9dffd5;font-weight:700}.nav{gap:21px}.nav strong{font-size:18px;font-weight:620}header span{font-size:13px;color:#c2d4cb}
+main{width:92%;max-width:1340px;margin:0 auto;padding:31px 0 48px}.intro{margin-bottom:22px}h1{font-size:clamp(29px,3vw,40px);letter-spacing:-.04em;line-height:1.32}.intro p{margin-top:7px;color:#51665c}
+.layout{display:grid;grid-template-columns:minmax(330px, .84fr) minmax(0,1.4fr);gap:20px;align-items:start}
+.panel{background:#fff;border:1px solid #dce5dd;border-radius:17px;box-shadow:0 4px 18px #09252106;min-width:0}.input{padding:21px;position:sticky;top:15px}.tools{gap:10px;flex-wrap:wrap}.section-title{font-size:19px;line-height:1.4;letter-spacing:-.02em}button.flat{padding:6px 0;border:none;color:#137455;background:none;font-size:13px;font-weight:600}button.flat:hover:enabled{background:none;text-decoration:underline}
+#example{padding:6px 10px;font-size:13px;color:#166247;background:#effaf4;border-color:#c9e8d8}#example:hover{background:#ddf7e8}
+textarea{display:block;width:100%;background:#f8faf8;padding:15px 16px;border:1px solid #dce5de;border-radius:12px;resize:vertical;height:clamp(240px,35vh,380px);min-height:150px;margin:16px 0 7px;line-height:1.95;font-size:16px;caret-color:#058d60}textarea::placeholder{color:#72847a}textarea:focus{border-color:#4db18e;outline:3px solid #d8f7e9;outline-offset:0}
+.small,.label,summary{font-size:13px;color:#597067}.small{line-height:1.7}.count{font-variant-numeric:tabular-nums}.subrow{min-height:30px}.note{border-top:1px solid #e1eae3;margin-top:13px;padding-top:15px}.note p+p{margin-top:6px}.note b{color:#344e42}
+.plan{overflow:hidden}.top{padding:20px 23px;flex-wrap:wrap;border-bottom:1px solid #e2eae4}.top p{margin-top:3px}.primary{display:inline-flex;gap:7px;align-items:center;justify-content:center;font-weight:630;color:#083c2b;background:#8aefbf;border-color:#77deaf;padding:10px 15px}.primary:hover:enabled{background:#71e1ac;border-color:#60cc9c}.primary svg{flex:none}#jump{display:none;width:100%;margin-top:12px}.empty{display:flex;align-items:center;justify-content:center;text-align:center;flex-direction:column;min-height:405px;padding:38px 23px 55px}.empty svg{width:min(100%,345px);height:auto;margin-bottom:18px}.empty h2{font-size:20px;margin-bottom:6px}.empty p{max-width:325px;font-size:14px;line-height:1.85}.empty .flat{margin-top:12px;font-size:14px}
+#prep{background:#f4fbf6;border-bottom:1px solid #dbece1;padding:11px 23px;color:#324e42}summary{cursor:pointer;line-height:1.75}#prep summary{font-weight:600;color:#15654b}#prep ul{padding:9px 0 2px 20px;font-size:14px}#prep li+li{margin-top:6px}
+ol{list-style:none;padding:0}.shot{padding:21px 23px 17px;position:relative}.shot+.shot{border-top:1px solid #e2eae4}.line{gap:10px;align-items:baseline}.number{font:600 13px/1.9 ui-monospace,Menlo,monospace;color:#507469;letter-spacing:.02em}
+.quote{font-size:17px;line-height:1.7;font-weight:610;overflow-wrap:anywhere;white-space:pre-wrap;min-width:0}mark{color:#0b4c37;background:linear-gradient(transparent 55%,#a3f1cc 55%,#a3f1cc 95%,transparent 95%)}.chips{gap:6px 13px;flex-wrap:wrap;margin:10px 0 13px;font-size:13px}.chip{font-size:12px;font-weight:600;border-radius:6px;display:inline-flex;align-items:center;line-height:1.7;padding:2px 8px;background:#dff7e9;color:#146147}.chip.calm{background:#f0f3f0;color:#506a5f}.chip.capture{background:#e5f0fa;color:#365779}
+dl{display:grid;grid-template-columns:auto 1fr;gap:5px 14px;font-size:14px;line-height:1.68}dt{color:#597067}dd{min-width:0;overflow-wrap:anywhere;color:#253e34}.choices{margin-top:12px;border-top:1px dashed #e0e8e2;padding-top:8px}.choices summary{color:#39705b;font-size:13px}.choices p{margin:7px 0}.choices select{width:100%;background:#f7faf8;font-size:14px;padding:8px;margin-top:4px}#more{width:calc(100% - 44px);margin:0 22px 20px}.foot{font-size:13px;margin-top:17px;color:#64796d}.foot a{display:inline-block;margin-right:17px}#results{scroll-margin-top:15px}[hidden]{display:none!important}
+@media(max-height:720px){.input{position:static}}
+@media(max-width:940px){.layout{grid-template-columns:minmax(305px,.85fr) minmax(0,1.35fr);gap:13px}main{width:95%}.input,.shot,.top{padding:16px}.top .primary{font-size:13px;padding:9px 10px}#prep{padding:10px 16px}.empty{min-height:370px}}
+@media(max-width:770px){header{padding:11px 16px;min-height:56px}header span{display:none}.nav{gap:15px}.nav strong{font-size:16px}.layout{display:flex;flex-direction:column}.input,.plan{width:100%}.input{position:static}main{width:auto;padding:22px 13px 30px}.intro{margin:0 2px 16px}.intro p{font-size:14px}textarea{height:190px;margin:12px 0 4px;padding:12px 13px}.note{margin-top:10px;padding-top:11px}#jump{display:block}.empty{min-height:295px;padding:22px 25px 34px}.empty svg{max-width:265px;margin-bottom:9px}.empty h2{font-size:18px}.choices select{font-size:16px}.section-title{font-size:18px}.foot{margin:15px 3px}.quote{font-size:16px}}
+@media(max-width:400px){.top,.input,.shot{padding:14px}.top{gap:9px;align-items:flex-start}.top .primary{padding:8px 9px}.top .small{font-size:12px}dl{gap:6px 10px}.tools{gap:8px}.nav{gap:13px}header a{font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><a href="../index.html">← Open Talk Motion</a><strong>口播规划</strong></div><span>本机处理　·　稿件不上传、不保存</span></header>
+<main>
+<div class="intro"><h1>这句话，怎么拍？</h1><p>把口播稿拆成一句句，看看哪里留给真人，哪里切录屏，哪几个字值得强调。</p></div>
+<div class="layout">
+<section class="panel input" aria-labelledby="script-title">
+<div class="row"><h2 class="section-title" id="script-title"><label for="script">口播稿</label></h2><div class="tools"><button class="flat" id="clear" disabled>清空</button><button id="example">试填示例</button></div></div>
+<textarea id="script" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" aria-describedby="split" placeholder="粘贴或写下口播稿，拍摄表会自动更新。&#10;&#10;想在某个地方切镜？在那儿换一行。"></textarea>
+<div class="row subrow"><p class="small" id="split">按句末标点或换行拆句</p><span id="count" class="small count">0 字</span></div>
+<button class="primary" id="jump" disabled>查看拍摄表 ↓</button>
+<div class="small note"><p><b>先排练，再定剪点。</b>这里只按文字规则初排，没有识别声音、手势或画面。进出点请对齐实拍。</p><p>稿件只在本页处理，关闭后不保留。需要留存时请下载拍摄表。</p></div>
+</section>
+<section class="panel plan" id="results" aria-labelledby="plan-title" tabindex="-1">
+<div class="row top"><div><h2 id="plan-title" class="section-title">逐句拍摄表</h2><p id="summary" class="small" aria-live="polite">等待口播稿</p></div>
+<button id="download" class="primary" disabled title="下载 Markdown 拍摄表"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>下载拍摄表 .md</button></div>
+<div class="empty" id="empty">
+<svg aria-hidden="true" viewBox="0 0 350 134" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M23 109h301" stroke="#dfe8e2" stroke-width="1.6" stroke-dasharray="3 7"/>
+<g transform="rotate(-8 79 70)"><rect x="14" y="30" width="120" height="78" rx="10" fill="#edf6ef" stroke="#97b6a7" stroke-width="1.5"/><path d="M26 51V41h11m74 0h11v10M26 87v10h11m74 0h11V87" stroke="#68a48a" stroke-width="1.8"/><circle cx="64" cy="59" r="12" fill="#a1ebc5" stroke="#275842" stroke-width="1.7"/><path d="M43 94c0-13 8-21 21-21s21 8 21 21H43Z" fill="#a1ebc5" stroke="#275842" stroke-width="1.7"/><path d="m80 51 6-4m-5 10h8m-9 6 6 4" stroke="#419d75" stroke-width="1.7"/></g>
+<g transform="rotate(8 274 70)"><rect x="212" y="30" width="121" height="78" rx="10" fill="#eaf2ee" stroke="#97b6a7" stroke-width="1.5"/><path d="M224 44h96M226 53h86v44h-86Z" stroke="#7ea390" stroke-width="1.6"/><rect x="266" y="60" width="37" height="16" rx="4" fill="#85e7b5" stroke="#459f76" stroke-width="1.5"/><path d="m285 70 3 21 5-7 10-1Z" fill="#fafdfa" stroke="#254c39" stroke-width="1.7"/></g>
+<rect x="107" y="17" width="135" height="98" rx="12" fill="#14382c"/><path d="M113 21h120" stroke="#1b4738" stroke-width="1.6"/><g stroke-width="2.4"><path d="m126 42 4 4 7-8m-11 28 4 4 7-8" stroke="#8aefbf"/><path d="M150 43h66m-66 24h46" stroke="#a9cbba"/><path d="M150 91h59" stroke="#8aefbf"/></g><rect x="125" y="85" width="12" height="12" rx="3" stroke="#8aefbf" stroke-width="1.8"/>
+</svg>
+<h2>从一句口播开始</h2><p class="small">填好稿件后，每句都会列出拍法、入场和退出时机。你也可以逐句换镜头。</p><button class="flat" id="try">用一段示例试试 →</button>
+</div>
+<details id="prep" hidden><summary>开拍前要备什么</summary><ul id="checklist"></ul></details>
+<ol id="shots"></ol><button id="more" hidden></button>
+</section>
+</div>
+<div class="foot"><a href="../index.html#05B" target="_blank" rel="noopener">查镜头 05B · 三步留屏 ↗</a><a href="editor.html#flow" target="_blank" rel="noopener">改动效文字 ↗</a></div>
+</main>
+<script>
+'use strict';
+// 仅内嵌公开镜头的拍摄字段，双击打开时无需请求 JSON。
+const library=[
+["01A","先给观众看成品","正脸讲第一句，另备三张自己的结果图","说出成果名时推近，抬头时展开画面","越过最后一张图，切到最强的结果","一张成品全屏停住，配一句问题",null,"开场"],
+["01B","把麻烦逐件摆出来","同机位看向三个方向，备好各环节截图","每报一个麻烦，在对应留白出现一个物件","第三项堆满时切到解法","用一段真实操作快放表现繁琐",null,"开场"],
+["01C","抬手叫停","手心朝镜头，停在嘴的侧面","掌心刹住时让标题定住，前一拍先清旧字","下一句话开头撤掉放射线，切实景","没抬手就卡在语气突然停住的位置","badge","转折"],
+["01D","把成品拆成图层","同一镜头另存干净底片、字层和前景","说到组成部分时定格，按报出的次序分层","轨道对齐后合回完整画面","同一帧逐层开关可见性",null,"拆解"],
+["01E","换一个执行者","指向自己，再向旁边的工具摆手","重读原主体时箭头指人，转折时把选框给工具","手扫出画面时擦掉旧称呼","同一位置直接替换两个主语",null,"转折"],
+["01F","原片和成片同步看","备齐同源版本，找同一个动作起点","提出区别时两窗等大，共享一路原声","相同动作播完再放大差异处","用同一帧的两张截图横排",null,"对比"],
+["01G","把示范动作带回现场","照着刚播的动作，真人再摊一次双手","样片的手收回时切到实拍起手帧","两枚标记落稳就让真人继续讲","动作不匹配时先切回正脸再演示",null,"手势"],
+["01H","从少量样本扩到整批","录下第一组缩略图和完整目录","说到新增时从首排向外扩展","数量可辨后把整墙交给下个镜头","用列表滚动和实际总数",null,"流程"],
+["01I","把散落材料收进一个工具","准备素材目录与整理后的工作界面","说到整理时缩拢缩略图，工具名出现时展开界面","播放头扫过一次便切到实操","切换整理前后两张同尺寸截图",null,"流程"],
+["01J","从拍摄到发送","录按下拍摄键、说话和提交的连续动作","镜头对上录制键时起，提交时最后一项点亮","确认上传完成后转入结果","仅留录制与提交两处实拍",null,"流程"],
+["01K","逐个划掉多余环节","沿用开场的物件与摆放次序","否定词落下时只划掉对应一项","最后留下仍需执行的一步","直接保留删减后的清单",null,"转折"],
+["01L","翻回最早一条记录","先遮敏，再录从列表回到目标句的过程","提到最初的问题时停滚，亮起原句","划线到句末后切回讲解","用已裁好的短句截图",null,"录屏"],
+["02A","一问带出画面和声音","真人两旁各留一块区域","第一个问题亮画格，第二个问题亮波形","选定一侧作为下一镜入口","切两次实拍细节并依次标注",null,"开场"],
+["02B","手动时跟随还是停下再弹","拍一次完整托掌，复制成两段同速视频","第一遍在停掌后弹牌，第二遍从抬腕时开始跟","两次停在同一高度，揭示先后关系","用起势、停住两张定格做对照",null,"对比"],
+["02C","听清声音落在哪一帧","保留一次有明显接触声的原视频","播放线到接触帧时停旁白，听原声","峰值经过后再解释","没有清楚原声就只标接触帧",null,"拆解"],
+["02D","把多次查找换成一步操作","录下旧搜索路径和新拖放动作","说到原流程时列候选，转折时拖进新入口","附件状态确定后撤光标","用一张旧流程图接新操作录屏",null,"对比"],
+["02E","把一秒拆成三帧","取起势、接触、结果三个真实画格","说到先后时暂停播放，逐帧定位","标完顺序后原速重放","降速一次，直接让人看动作",null,"拆解"],
+["02F","同一刻度比两组数","确认对象、单位、起点与两次测量值","读第一组立基线，读第二组伸出另一条","条形停止后留够读数的时间","没有数值就并排展示两种结果","compare","对比"],
+["02G","一边看细节一边看效果","录一处局部细节和一次完整回放","分析时放大左侧，验证时只播放右侧","回放结束后收回放大镜","先给局部静帧，再全屏放一遍",null,"对比"],
+["02H","查原页面的限制","从入口录到有依据的说明行","鼠标停到目标行时压暗旁文","限定条件读完后恢复上下文","截取相邻两行，保留标题",null,"录屏"],
+["02I","筛选后发出","录候选列表、选中状态和接收区域","勾选时缩略图脱离列表，放手时吸附","看到已发送再切走","用选中前后的真实列表",null,"流程"],
+["03A","从第一个入口开始教","慢速录完整点击路径，保留等待","招呼观众跟做后进入全屏，逐次指向当前按钮","确认页出现后停一下","拆成有顺序的步骤截图",null,"录屏"],
+["03B","指出一小段的起止","在时间线上实际拉出要讲的选区","报起点时锁左端，报终点时锁右端","只回放选中范围","用两个时间标记代替拖动",null,"拆解"],
+["03C","一个重音带动多个层次","备好原声、带字版与无字版","先听关键字，再分次标出推镜、文字与贴纸","撤标记后整句原速播放","只拆最影响理解的一层",null,"拆解"],
+["03D","把泛泛的问题变具体","写出对象、任务、条件、期望结果","每说出一项就补一个短词","组合成能直接照做的完整句子","在一张静态示例上分段划线",null,"流程"],
+["03E","沿手势叠出台阶","手从低向高移动，台阶一侧留空","手腕经过每个高度时加一层","最上层接下一张图表","沿固定刻度逐格亮起",null,"手势"],
+["03F","用同一组方块讲增减","用同口径准备增加与减少两个例子","说到相反变化时让增量改为移出","方块回到同一基准线再报数","同一网格顺序播两次",null,"转折"],
+["03G","把总量拆成等份","确认总量、单格含义和单位","先报总量，再抽出一格解释比例","网格排齐后留给扣减镜头","只画总量条，保留同一零点",null,"数据"],
+["03H","扣掉一项后还剩多少","给出非负总量和本次实际扣减","说出扣减项时让格子退场，余量同步变化","余量定住后再接表情","用一行减法保留结果与单位","budget","数据"],
+["03I","把口播交给工具","录本人选文件、拖放和上传完成","拖动起始时露出缩略图，松手时对准落点","进度结束后才进入下一步","保留入口和完成状态两帧",null,"录屏"],
+["03J","约定一段可验收的小样","准备交付要求与实际播放器","按口播顺序列原声、内容与时长","出现可播放的结果后再打勾","没导出时只展示要求，别标已完成",null,"流程"],
+["04A","喜欢一个点却不满意整体","拍认可与犹豫两种自然反应","肯定词先亮局部，转折词切回全貌","表情停住再抛出原因","在同一版上圈出满意和待改位置",null,"转折"],
+["04B","让人看懂补充了什么","完整录选择、上传和结果列表","文件被选中时推近，上传完成后才展示整批","落回原始记录让人核对","只放大关键行，省去缩略图墙","spot","录屏"],
+["04C","定位并回放指定片段","录选中条目、跳转时间、按下回放","念到目标时先定文件，再定时间","点击后切到完整播放区","直接放选区，附原始时间标记",null,"录屏"],
+["04D","看和听是否在同一拍","保存有原声的动作片段与时间线","播放线对准动作时同时标注波形","旁白让出一次完整回放","原速和慢速各播一次，慢速静音",null,"拆解"],
+["04E","从许多做法里选一种","挑几张差异清楚的旧例","列举末尾暂停翻牌，托住要追问的一张","只留即将比较的版本","一张拼图加一个选框",null,"转折"],
+["04F","从反馈找到选择理由","准备同一内容的前后版本及差异","说到取舍时拉开两版，圈出唯一变量","理由落定后撤掉次要版本","只展示修改处的前后截图",null,"对比"],
+["04G","揭晓候选方案","准备能打开的物件，另备候选画面","说出揭晓词时开盖，画面向两侧分散","候选进入比较位后撤去容器","沿一道竖缝揭开两个选项",null,"转折"],
+["04H","双手拉开两个选项","双掌从中央向两侧打开，手腕完整入镜","双手起动时两窗跟随，停手时固定标签","放大到两边都能看清再开始比较","直接用等宽双窗",null,"手势"],
+["04I","同一句展示两种步骤排法","两份样片锁同一起点，只保留一路声音","第二步出现时一侧保留第一步，另一侧替换","答案公布前保持等亮","同一时刻定格对比",null,"对比"],
+["05A","选择后说明理由","沿用双窗末帧，补录一句解释","说出选择后再移走另一侧，保留选择依据","理由可见后还给真人","两张截图里只放大被选的区域",null,"对比"],
+["05B","三步讲完还能回看第一步","人物靠一侧，另一侧留三行字的空间","每个动作词亮一行，前面两行保留","第三步说完停到能从头读一遍","把三行做成固定字幕，只移动强调色","flow","流程"],
+["05C","指出哪些固定、哪些能换","准备同一版式的两个主题","先圈固定区，再替换中间内容","切完后再看一次整体排版","两张图快速交替，角落保持对齐",null,"对比"],
+["05D","换窗口后信息还在吗","录旧页面和新窗口，先遮掉私密文字","提到换环境时翻走旧记录，留下空输入区","问题说完再展示实际测试","用空白示意页，明确标注示意",null,"转折"],
+["05E","从长片中留一段样片","录真实选区、裁切和另存","剪刀落在实际两端，显示新片时长","看到单独文件再给完成状态","以进出点清单代替剪刀动画",null,"录屏"],
+["05F","把反馈变成检查单","把意见改成能看见或听见的标准","每说一项就写一行，核过后才打勾","最后保留可执行的检查项","只给一条修改前后对照",null,"流程"],
+["05G","让散乱资料变成手册","准备若干封面、分类和整理后的目录","提到归类时让卡片按用途合并","分页完成后打开一页看内容","滚动真实目录，停在目标分类",null,"流程"],
+["05H","点一下播放演示","给按钮留位，食指点下再收回，另录演示","指尖碰到虚拟按钮那帧压下，下一帧开始演示","演示播完回到原按钮","全屏用真实鼠标点击，不叠手指",null,"手势"],
+["05I","让观众听见反馈声","录下按键和完整回声，口播留空","按住试听键后才让声音响，亮点跟随实际峰值","尾音落完再恢复人声","现场已有提示音就沿用原声",null,"录屏"],
+["05J","同时亮出两项成果","两侧留白，各备一张结果图","说到两项名称时分别推到手旁","两边停稳后一起收走","两张缩略图加短标签",null,"收尾"],
+["05K","把选中项放回资料库","手从选中位置指向收纳位置","指尖移动时让卡片折起并移向目标","进入目录后只留下收录状态","录一次真实收藏操作",null,"手势"],
+["05L","记住一条短口令","留出一行空间，把口令压到几个字","每个重读字落成一个键，末尾划线","整句能读完以后再切","固定短句只高亮可替换部分","keys","收尾"],
+["05M","把多份材料带到下一次","录归档前的列表和接收端的目录","说到移交时按顺序框选、合并、转入目标","打开目标文件再结束","仅列必要的文件名与用途",null,"流程"],
+["05N","把前一段的成果接到下一段","取前段结尾和下段开头相同的动作","交付物落稳时推入其中一个画面","停在与下段同位置的手势","用同一张静帧做接头",null,"转折"],
+["06A","从成片倒回拍摄提示","取成片动作和拍摄时的提示稿","提出怎么拍时倒带，停在提示词所在行","读完动作要求后切实拍","成片下方并排放一句动作提示",null,"拆解"],
+["06B","两次托掌各走一条路径","双掌依次抬起，手腕从起点到终点都入画","在起势、经过、停住三个位置校正每只手","两手放下前让牌子退场","仅在停掌后的稳定段使用数字牌",null,"手势"],
+["06C","从附件到一句指令","录输入和提交，确保文字可读","附件加载好才开始打字，点击时送出","看到真实提交状态后切走","保留一张输入完成的截图",null,"录屏"],
+["06D","依次展示三项交付","准备视频、字幕、封面各一份预览","按报出的顺序亮相，每项只出现一次","全部对齐后留一拍","三栏文件清单加实物缩略图",null,"收尾"],
+["06E","把两组数放在掌心上方","左右掌依次托起，各停一拍再收手","一只手停稳出现一枚牌，第二只按实际间隔跟进","手开始落下之前撤牌","用同刻度双条图","hands","手势"],
+["06F","把门槛变成一道障碍","备好需满足的条件和真实结果，侧向划手","手臂经过时擦出判定线，逐一示范是否越过","判定明确便回到实际案例","用刻度线标数值与门槛",null,"数据"],
+["06G","展示短口令背后的准备","先给短指令，再备好支持它的材料","说到前期准备时翻转键帽，露出材料","归到几张可读的卡片后停住","逐条标出必需的输入文件",null,"拆解"],
+["06H","从工作现场切到休息","录按停和起身取杯两个动作","快门落下短暂停格，借身体转向切景","手碰到杯子时回归正常速度","一次同方向动作切换",null,"转折"],
+["06I","验证固定字幕和声音","取两段同规则的视频与对应声轨","先定位字幕，再让播放线经过声音落点","两段位置对齐后撤参考线","并排放两个截图，原声分开听",null,"拆解"],
+["06J","用物件搭出使用场景","人物让出下方区域，备一件核心道具和两个细节","手指向桌面时架起主物件，再逐个放细节","场景摆好后推向真实操作","直接拍自己的桌面",null,"手势"],
+["06K","同一方法换三个场景","每个场景准备一件能辨认的物件和结果","每换一个用途就替换道具，核心动作保持一致","最后只留最贴近观众的例子","用三张同构的结果图",null,"流程"],
+["06L","把许多选项收成一个起点","从实际候选里选一个最容易试的","说到只选一个时压暗其余，抬起目标","选中的一项留在下一镜起点","用列表里的单选高亮",null,"收尾"],
+["06M","把选中的素材送进输入框","录一次从选择到附件就绪的过程","缩略图从上一镜末位开始，松手时进入输入框","附件确认后光标出现","从已选画面直接切到接收结果",null,"录屏"],
+["06N","留一句能照做的话","最后一句拆成背景、问题和行动三行","短句随停顿分行，最后一个动词换色","说完让整句再停一拍，不叠新标题","整句常驻，只划出下一步","type","收尾"]
+];
+const templates={flow:'三步留屏',budget:'方格扣减',type:'分句打字',compare:'两条对比',hands:'双掌数字牌',spot:'局部聚焦',keys:'口令键帽',badge:'漫画叫停'};
+const screen=new Set('01H 01I 01J 01L 02D 02H 02I 03A 03B 03I 04B 04C 05D 05E 05I 05M 06C 06M'.split(' '));
+const onCamera=new Set('01A 01B 01C 01E 01G 02A 02B 03D 03E 04A 04G 04H 05A 05B 05H 05J 05K 05L 06B 06E 06F 06H 06J 06N'.split(' '));
+const sounds={
+'01A':'首张成品落稳时可用一次卡片轻弹 S001','01C':'掌心停住时可加一次重落 S006','01F':'两版只放一路原声','01K':'最后一项划掉时可用一次划线 S004',
+'02C':'停旁白，只听真实接触声','02F':'第二组数值停稳时可用一次轻弹 S001','03A':'首次实际点击可配点按 S003','03H':'余量停稳时可用一次重落 S006',
+'04B':'框到目标时可用一次划线 S004','04D':'保留原声，回放时停旁白','04H':'拉开两窗时可配短扫 S002','05B':'第一行落稳时可用一次轻弹 S001',
+'05I':'让出旁白，听完现场反馈声','05L':'首个重读字可配一次点按 S003','06C':'仅在确实提交成功后可配完成提示 S005','06E':'第一张牌落稳时可配轻弹 S001'
+};
+const plain={id:'',title:'真人直讲',kind:'真人直讲',shoot:'正视镜头，自然说完，双手放松，底部给字幕留空',trigger:'起句前看向镜头，稳住一拍，不叠字卡',exit:'句末留半拍，让表情落稳再切',sound:'保留口播原声',fallback:'沿用同机位完整口播，保留自然停顿'};
+const keep={id:'keep',title:'保留操作原画',kind:'连续录屏',shoot:'从当前界面录到操作结果，提前遮掉私密信息',trigger:'沿着光标或手指继续看，不另加标记',exit:'界面更新并停稳后再切',sound:'保留口播和真实操作声',fallback:'用操作前后两张截图承接'};
+const stepTwo={...plain,title:'保留前一步',kind:'延续步骤卡',shoot:'站位和目光不变，手自然收回，别挡住相邻两行',trigger:'读到第二个动作词时，第二行亮起，保留第一行',exit:'沿用同一张步骤卡，给下一行留空',fallback:'保留前两步的固定字幕'};
+const stepThree={...stepTwo,title:'看完全部步骤',shoot:'保持原来的站位，最后一个动作说完稍停',trigger:'第三个动作词亮起，前两行仍可见',exit:'让观众从头读完三步，切到操作前整张撤去',fallback:'三步固定展示，第三行加粗'};
+const byId=new Map([['',plain],['keep',keep]]);
+for(const [id,title,shoot,trigger,exit,fallback,template,category] of library){
+  byId.set(id,{id,title,shoot,trigger,exit,fallback,template,category,
+    kind:screen.has(id)?'录屏':onCamera.has(id)?'真人出镜':'素材演示',sound:sounds[id]||'保留原声，不另加提示音'});
+}
+// 局部聚焦也适用于单次点击，不要求每次操作都有附件上传。
+const clickShot={...byId.get('04B'),shoot:'从入口录到按钮或目标行，保留点击后的真实变化，先遮掉私密信息',trigger:'指针停在目标上时框住这一处，别挡住按钮名',exit:'滚动或跳页前撤框，再露出操作结果',fallback:'只裁大目标区域，保留周围一行作参照'};
+const cameraNotes={'05B':'人物站在画面一侧，另一侧留三行字，摊手后停半拍','06E':'左右掌依次托起，手腕完整入画，掌心上方留出数字位置','02F':'人物靠边站，给两条横条留空，核对两组数的对象、单位和起点','03H':'人物站在一侧，给方格留空，核对总量、扣减和单位','06N':'看镜头说最后一句，侧边留三行位置，按意群停顿','01C':'掌心朝镜头，停在嘴旁，另一边给喊停词留空','05L':'脸侧留出一行字，重读口令，最后停半拍'};
+for(const [id,shoot] of Object.entries(cameraNotes))Object.assign(byId.get(id),{shoot,kind:'真人出镜'});
+const sample='手机里这么多相似的照片，怎么挑？\n先分组，再挑选，最后导出。\n不用赶时间，慢慢看就好。\n点开相册，选中同一天拍的照片。\n放大看细节，留下最清楚的那张。\n现在就挑一组照片试试吧。';
+const $=id=>document.getElementById(id);
+const input=$('script'), list=$('shots');
+let rows=[],auto=[],saved=null,changed=new Map(),limit=40,delay=0,previousValue=null;
+function node(tag,text,cls){
+  const el=document.createElement(tag);
+  if(text!==undefined)el.textContent=text;
+  if(cls)el.className=cls;
+  return el;
+}
+function link(label,url){
+  const a=node('a',label);a.href=url;a.target='_blank';a.rel='noopener';return a;
+}
+function splitText(value){
+  const parts=[];
+  // 不拆中文逗号、数字小数点和网址中间的点。
+  for(const line of value.split(/[\r\n\u2028\u2029]+/u)){
+    let start=0;
+    const stops=/[。！？!?；;]+[”’」』）》】"'）]*|[.]+(?=\s|$)/gu;
+    for(const end of line.matchAll(stops)){
+      let part=line.slice(start,end.index+end[0].length).trim();
+      if(part)parts.push(part);
+      start=end.index+end[0].length;
+    }
+    const rest=line.slice(start).trim();if(rest)parts.push(rest);
+  }
+  return parts;
+}
+const patternRules=[
+ ['01C',/停一下|等一下|先停|先别|别急|慢着|打住|停一停|住手|不要急|别再|^停[！!。]/],
+ ['06E',/左手.{0,24}右手|右手.{0,24}左手|掌心.{0,12}(?:数|牌)|两手各|双掌.{0,10}(?:数|牌)/],
+ ['03H',/还剩|剩下|剩余|余额|扣掉|扣除|减掉|用掉|花掉|余下/],
+ ['05B',/三步|三个步骤|第[一1]步|第[一1][、，,：:]|先.{0,28}再.{0,28}(?:最后|然后)|首先.{0,28}其次.{0,28}最后|一是.{0,24}二是.{0,24}三是/],
+ ['05L',/记住(?:这|一句|四|六|八)|口诀|口令|秘诀|记牢|记好|记住[：:]/],
+ ['01F',/原片.{0,20}成片|成片.{0,20}原片|原图.{0,20}(?:修|成)图|处理前后|剪辑前后|前后对比|修改前后|对比一下|对照看/],
+ ['02G',/放大看|看细节|局部细节|放大细节/],
+ ['04D',/音画同步|声画同步|对齐.{0,12}(?:声音|画面)|声画.{0,10}同一拍/],
+ ['05I',/试听|听一下|听一听|听听|仔细听/],
+ ['02C',/波形|声音落在|接触声|声音.{0,5}哪一帧/],
+ ['02E',/逐帧|关键帧|一帧一帧|慢动作/],
+ ['03B',/起止|入点.{0,14}出点|时间线.{0,16}(?:选区|选中)/],
+ ['05E',/裁切|截取.{0,10}(?:片段|视频|一段)|剪出一段/],
+ ['01D',/拆成.{0,12}层|拆开图层|图层|分层/],
+ ['04H',/双手.{0,8}(?:拉开|摊开|打开)|左边.{0,24}右边|一边是.{0,20}另一边/],
+ ['06B',/抬起手掌|托掌|抬手|掌心向上/],
+ ['01K',/不用.{0,22}不用|不需要.{0,22}不需要|省去.{0,14}步骤|无需.{0,22}无需/],
+ ['01B',/麻烦|繁琐|太复杂|又要.{0,16}又要/],
+ ['01A',/先看.{0,8}(?:成品|成果|结果|效果|成片)|看看成品|这就是.{0,8}(?:成品|效果|成果|成片)/],
+ ['01L',/最早.{0,12}(?:记录|对话|消息)|聊天记录|原始记录/],
+ ['05F',/检查单|检查清单|逐项检查|验收标准/],
+ ['03G',/等分|等份|每格代表|平均分成/],
+ ['06F',/门槛|达标|最低要求/],
+ ['06L',/只选一个|先选一个|挑一个最/],
+ ['06C',/输入指令|输入提示词|提交指令|发送指令/],
+ ['06M',/拖到输入框|拖进输入框|放进输入框/],
+ ['03I',/拖入|拖进|拖放|上传|拖到|导入文件/],
+ ['04C',/跳转到|定位到|回放.{0,10}片段/],
+ ['04B',/点击|点一下|点开|点进|点按|单击|双击|按下|选择按钮|选中|勾选|点这里|这个按钮|这一行|这个位置|看这里|右上角|左下角|右下角|左上角/],
+ ['03A',/打开.{0,18}(?:页面|首页|软件|相册|应用|设置|菜单|文件|浏览器|网站)|进入.{0,14}(?:页面|首页|设置|菜单|界面)|录屏|下拉|滑动|导出到|保存到/],
+ ['05G',/分类整理|整理成册|整理成手册|归类/],
+ ['06K',/三个场景|三种场景|三个用途/],
+ ['06N',/现在就|马上试|试试看|试一试|动手试|你也试|不妨试|从今天开始|试试吧|去试试|轮到你|照着做/]
+];
+function matchShot(s,i,all){
+  const numbers=s.match(/\d+(?:[.,]\d+)?|[零一二三四五六七八九十百千万两]+(?=秒|分|小?时|元|张|个|次|天|倍|块|万|千|件|人|份|步|%)/gu)||[];
+  const compare=/(?:对比|相比|比较|原来|之前|以前|现在|变成|只要|只需|缩短|降低|提高|从|提升|减少|增长|分别|手动|而|VS|vs|到|比)/;
+  let m;
+  for(const [id,re] of patternRules){
+    if(id==='05L'&&numbers.length>=2&&(m=s.match(compare)))return {id:'02F',cue:m[0]};
+    m=s.match(re);if(!m)continue;
+    if(id==='05B'&&s.length<12&&/三步/.test(s)&&/先.{0,28}再.{0,28}(?:最后|然后)/.test(all[i+1]||''))return {id:'',cue:''};
+    return {id,cue:m[0],click:id==='04B'&&!/上传|附件/.test(s)};
+  }
+  return {id:'',cue:''};
+}
+function arrange(text){
+  const sentences=splitText(text),occurrences=new Map();let prev='',effects=0,step=0;
+  return sentences.map((s,i)=>{
+    const n=(occurrences.get(s)||0)+1;occurrences.set(s,n);
+    const key=JSON.stringify([s,n]),result=matchShot(s,i,sentences);
+    let {id,cue,click}=result;
+    const nextStep=step===1?s.match(/^(?:第[二2]步|其次|第二[、，,：:])/):step===2?s.match(/^(?:第[三3]步|最后|第三[、，,：:])/):null;
+    if(nextStep){
+      const shot=step===1?stepTwo:stepThree;
+      step=step===1?2:0;effects=0;prev='';
+      return {s,key,shot,cue:nextStep[0]};
+    }
+    step=0;
+    if(id&&id===prev){
+      id=screen.has(id)?'keep':'';cue='';click=false;
+    }
+    let shot=click?clickShot:byId.get(id);
+    if(effects>=2&&shot.template){
+      // 已经连续用了两处动效，保留这句的信息，改用静态素材或真实操作。
+      if(id==='04B'){shot=byId.get('03A');id='03A'}
+      else{
+        shot={...shot,template:null,kind:'静态演示',shoot:shot.fallback,trigger:'读到关键信息时直接切入静态画面',exit:'停到内容能读完，再切回真人',sound:'保留口播原声',fallback:'只拍真人，关键词用普通字幕标出'};
+      }
+    }
+    if(id==='05B'&&/^(?:第[二2]步|其次|第二[、，,：:])/.test(sentences[i+1]||''))step=1;
+    prev=id;effects=shot.template?effects+1:0;
+    return {s,key,shot,cue};
+  });
+}
+function currentRows(){
+  rows=auto.map(row=>changed.has(row.key)?{...row,shot:byId.get(changed.get(row.key)),cue:''}:row);
+}
+function collect(){
+  const prep=[];
+  if(rows.some(r=>r.shot.kind==='真人出镜'||!r.shot.id))prep.push('真人先完整讲一遍，字幕区留空，手势前后各留半拍。');
+  if(rows.some(r=>r.shot.kind.includes('录屏')))prep.push('关闭通知，遮好账号和私密内容。录屏从操作入口开始，一直录到结果停稳。');
+  const seen=new Set();
+  rows.forEach(({shot},i)=>{
+    if(!shot.id||shot===keep||seen.has(shot.shoot))return;
+    seen.add(shot.shoot);prep.push('第 '+(i+1)+' 句 · '+shot.shoot);
+  });
+  return prep;
+}
+function renderCard(row,i){
+  const {s,shot,cue,key}=row;
+  const li=node('li',undefined,'shot'),line=node('div',undefined,'line'),q=node('p',undefined,'quote');
+  const at=cue?s.indexOf(cue):-1;
+  if(at<0)q.textContent=s;
+  else q.append(s.slice(0,at),node('mark',cue),s.slice(at+cue.length));
+  line.append(node('span',String(i+1).padStart(2,'0'),'number'),q);li.append(line);
+  const chips=node('div',undefined,'chips');
+  chips.append(node('span',shot.kind,'chip'+(shot.kind.includes('录屏')?' capture':shot===plain?' calm':'')));
+  if(shot.id&&shot!==keep)chips.append(link(shot.id+' · '+shot.title+' ↗','../index.html#'+shot.id));
+  if(shot.template)chips.append(link('改字 · '+templates[shot.template]+' ↗','editor.html#'+shot.template));
+  li.append(chips);
+  const dl=node('dl');
+  for(const [k,v] of [[shot.kind.includes('录屏')?'录屏':'拍法',shot.shoot],['入场',shot.trigger],['退出',shot.exit],['声音',shot.sound]])dl.append(node('dt',k),node('dd',v));
+  li.append(dl);
+  const details=node('details',undefined,'choices');
+  details.append(node('summary','换镜头 / 看备用拍法'),node('p','备选拍法　'+shot.fallback,'small'));
+  details.addEventListener('toggle',()=>{
+    if(!details.open||details.querySelector('select'))return;
+    const select=node('select');select.setAttribute('aria-label','给第 '+(i+1)+' 句换镜头');
+    const groups=new Map();
+    function add(parent,label,value){const el=node('option',label);el.value=value;parent.append(el)}
+    add(select,'自动推荐 · '+auto[i].shot.title,'auto');add(select,'只留真人原声','');add(select,'只用连续录屏','keep');
+    for(const p of byId.values()){
+      if(!p.category)continue;
+      if(!groups.has(p.category)){const g=node('optgroup');g.label=p.category;groups.set(p.category,g);select.append(g)}
+      add(groups.get(p.category),p.id+' · '+p.title,p.id);
+    }
+    select.value=changed.has(key)?changed.get(key):'auto';
+    select.addEventListener('change',()=>{
+      if(select.value==='auto')changed.delete(key);else changed.set(key,select.value);
+      currentRows();refreshHeader();const next=renderCard(rows[i],i);li.replaceWith(next);
+      next.querySelector('summary').focus({preventScroll:true});
+    });
+    details.append(select);
+  });
+  li.append(details);return li;
+}
+function refreshHeader(){
+  const total=rows.length,amt=rows.filter(r=>r.shot.template).length;
+  $('summary').textContent=total?total+' 句 · '+amt+' 处可改动效':'等待口播稿';
+  $('download').disabled=$('jump').disabled=!total;$('empty').hidden=!!total;$('prep').hidden=!total;
+  const ul=$('checklist');ul.replaceChildren(...collect().map(t=>node('li',t)));
+}
+function showMore(){
+  const end=Math.min(rows.length,limit),frag=document.createDocumentFragment();
+  for(let i=list.childElementCount;i<end;i++)frag.append(renderCard(rows[i],i));
+  list.append(frag);$('more').hidden=end===rows.length;
+  $('more').textContent='再看 '+Math.min(40,rows.length-end)+' 句 · 共 '+rows.length+' 句';
+}
+function update(){
+  clearTimeout(delay);
+  if(previousValue===input.value)return;
+  previousValue=input.value;
+  $('count').textContent=Array.from(input.value.replace(/\s/gu,'')).length+' 字';
+  $('clear').disabled=!input.value;
+  auto=arrange(input.value);
+  const keys=new Set(auto.map(r=>r.key));
+  for(const k of changed.keys())if(!keys.has(k))changed.delete(k);
+  currentRows();limit=40;list.replaceChildren();refreshHeader();showMore();
+}
+function setText(value){
+  saved=input.value?{value:input.value,changed:new Map(changed)}:null;
+  changed.clear();input.value=value;update();
+  $('example').textContent=saved?'还原原稿':'试填示例';
+}
+function example(){
+  if(saved){
+    input.value=saved.value;changed=saved.changed;saved=null;previousValue=null;update();$('example').textContent='试填示例';
+  }else setText(sample);
+}
+function markdownCell(value){
+  return String(value).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+    .replace(/[\\`*_\[\]{}|~!]/g,'\\$&').replace(/[\r\n\u2028\u2029]+/gu,' ');
+}
+function markdown(){
+  const lines=['# 逐句拍摄表','','共 '+rows.length+' 句。按文字规则初排，未识别音视频。请按实拍的语气、手势与屏幕变化校准剪点。','','## 开拍前','',...collect().map(t=>'- '+markdownCell(t)),'','## 逐句安排','','| 序号 | 口播原句 | 文字线索 | 画面 | 拍法或录屏 | 入场 | 退出 | 声音 | 参考镜号 | 模板 | 备用拍法 |','| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |'];
+  rows.forEach(({s,shot,cue},i)=>{
+    const ref=!shot.id||shot===keep?'—':shot.id+' '+shot.title;
+    lines.push('| '+[i+1,s,cue||'—',shot.kind,shot.shoot,shot.trigger,shot.exit,shot.sound,ref,templates[shot.template]||'—',shot.fallback].map(markdownCell).join(' | ')+' |');
+  });
+  return lines.join('\n')+'\n';
+}
+input.addEventListener('input',()=>{
+  clearTimeout(delay);delay=setTimeout(update,160);
+  $('clear').disabled=!input.value;
+  if(saved&&input.value===saved.value){changed=saved.changed;saved=null;$('example').textContent='试填示例';previousValue=null}
+});
+$('example').onclick=$('try').onclick=example;
+$('clear').onclick=()=>{setText('');input.focus()};
+$('jump').onclick=()=>{update();$('results').focus({preventScroll:true});$('results').scrollIntoView({block:'start'})};
+$('more').onclick=()=>{limit+=40;showMore()};
+$('download').onclick=()=>{
+  update();if(!rows.length)return;
+  const url=URL.createObjectURL(new Blob([markdown()],{type:'text/markdown;charset=utf-8'}));
+  const a=node('a');a.href=url;a.download='口播拍摄表.md';document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),30000);
+};
+update();
+</script>
+</body>
+</html>

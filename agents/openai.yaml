@@ -1,0 +1,4 @@
+interface:
+  display_name: "Open Talk Motion · 口播剪辑"
+  short_description: "把口播逐句变成手势、录屏与动效安排，用本地素材合成视频"
+  default_prompt: "用 $open-talk-motion 帮我逐句设计口播、动作和录屏，已有素材就先合成一段可播放的样片。"

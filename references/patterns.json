@@ -1,0 +1,2562 @@
+[
+  {
+    "id": "01A",
+    "title": "先给观众看成品",
+    "intent": "先给观众看成品",
+    "shoot": "正脸讲第一句，另备三张自己的结果图",
+    "trigger": "说出成果名时推近，抬头时展开画面",
+    "exit": "越过最后一张图，切到最强的结果",
+    "fallback": "一张成品全屏停住，配一句问题",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "实景里顶出薄荷绿大字，花字气泡和速度线聚焦"
+      },
+      {
+        "frame": 47,
+        "action": "真人抠出白边，短闪切成贴纸"
+      },
+      {
+        "frame": 64,
+        "action": "圆形遮罩打开教程格墙"
+      },
+      {
+        "frame": 80,
+        "action": "画面翻成立体卡片"
+      },
+      {
+        "frame": 97,
+        "action": "镜头从卡片间穿过去"
+      }
+    ],
+    "duration_frames": 118,
+    "category": "开场",
+    "template": null,
+    "original_in": "00:00.00",
+    "original_out": "00:03.93"
+  },
+  {
+    "id": "01B",
+    "title": "把麻烦逐件摆出来",
+    "intent": "把麻烦逐件摆出来",
+    "shoot": "同机位看向三个方向，备好各环节截图",
+    "trigger": "每报一个麻烦，在对应留白出现一个物件",
+    "exit": "第三项堆满时切到解法",
+    "fallback": "用一段真实操作快放表现繁琐",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "暖橙安装卡出现，进度条推进"
+      },
+      {
+        "frame": 48,
+        "action": "斜切冷蓝分身，插件拼图入位"
+      },
+      {
+        "frame": 96,
+        "action": "第三个分身抬起紫色终端"
+      },
+      {
+        "frame": 121,
+        "action": "命令行逐字显示要执行的操作"
+      },
+      {
+        "frame": 164,
+        "action": "问号和报错角标挤到前景"
+      }
+    ],
+    "duration_frames": 198,
+    "category": "开场",
+    "template": null,
+    "original_in": "00:03.93",
+    "original_out": "00:10.53"
+  },
+  {
+    "id": "01C",
+    "title": "抬手叫停",
+    "intent": "抬手叫停",
+    "shoot": "手心朝镜头，停在嘴的侧面",
+    "trigger": "掌心刹住时让标题定住，前一拍先清旧字",
+    "exit": "下一句话开头撤掉放射线，切实景",
+    "fallback": "没抬手就卡在语气突然停住的位置",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "报错卡向画外飞散"
+      },
+      {
+        "frame": 5,
+        "action": "举掌制动，快速拉近"
+      },
+      {
+        "frame": 10,
+        "action": "深蓝实景切成黄圆、网点和放射线"
+      },
+      {
+        "frame": 17,
+        "action": "人物白边与喊停花字定住"
+      }
+    ],
+    "duration_frames": 29,
+    "category": "转折",
+    "template": "badge",
+    "original_in": "00:10.53",
+    "original_out": "00:11.50"
+  },
+  {
+    "id": "01D",
+    "title": "把成品拆成图层",
+    "intent": "把成品拆成图层",
+    "shoot": "同一镜头另存干净底片、字层和前景",
+    "trigger": "说到组成部分时定格，按报出的次序分层",
+    "exit": "轨道对齐后合回完整画面",
+    "fallback": "同一帧逐层开关可见性",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "接住上一张漫画海报，整幅后退"
+      },
+      {
+        "frame": 10,
+        "action": "花字、真人、特效、背景错层悬浮"
+      },
+      {
+        "frame": 36,
+        "action": "四个平面翻下并排进轨道"
+      },
+      {
+        "frame": 56,
+        "action": "波形和剪刀接管，播放针扫过"
+      },
+      {
+        "frame": 73,
+        "action": "镜头顺轨道推回人物"
+      }
+    ],
+    "duration_frames": 82,
+    "category": "拆解",
+    "template": null,
+    "original_in": "00:11.50",
+    "original_out": "00:14.23"
+  },
+  {
+    "id": "01E",
+    "title": "换一个执行者",
+    "intent": "换一个执行者",
+    "shoot": "指向自己，再向旁边的工具摆手",
+    "trigger": "重读原主体时箭头指人，转折时把选框给工具",
+    "exit": "手扫出画面时擦掉旧称呼",
+    "fallback": "同一位置直接替换两个主语",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "提出问题，问号从侧面入场"
+      },
+      {
+        "frame": 23,
+        "action": "用空心轮廓保留主语的位置"
+      },
+      {
+        "frame": 53,
+        "action": "手指向自己，实心字和箭头落下"
+      },
+      {
+        "frame": 83,
+        "action": "选框光标框住对象"
+      },
+      {
+        "frame": 114,
+        "action": "工具标签接替人名"
+      },
+      {
+        "frame": 151,
+        "action": "扫手擦开字，薄荷粒子带出新句"
+      }
+    ],
+    "duration_frames": 193,
+    "category": "转折",
+    "template": null,
+    "original_in": "00:14.23",
+    "original_out": "00:20.67"
+  },
+  {
+    "id": "01F",
+    "title": "原片和成片同步看",
+    "intent": "原片和成片同步看",
+    "shoot": "备齐同源版本，找同一个动作起点",
+    "trigger": "提出区别时两窗等大，共享一路原声",
+    "exit": "相同动作播完再放大差异处",
+    "fallback": "用同一帧的两张截图横排",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "口播提示“重点看这里”，两侧腾位"
+      },
+      {
+        "frame": 29,
+        "action": "左侧竖屏底片亮起"
+      },
+      {
+        "frame": 66,
+        "action": "右侧成片入位"
+      },
+      {
+        "frame": 81,
+        "action": "双窗放大，对齐同一时刻"
+      },
+      {
+        "frame": 105,
+        "action": "第一掌托起金牌，此处只留样片原声"
+      },
+      {
+        "frame": 152,
+        "action": "第二掌托起蓝牌，两牌归位"
+      }
+    ],
+    "duration_frames": 205,
+    "category": "对比",
+    "template": null,
+    "original_in": "00:20.67",
+    "original_out": "00:27.50"
+  },
+  {
+    "id": "01G",
+    "title": "把示范动作带回现场",
+    "intent": "把示范动作带回现场",
+    "shoot": "照着刚播的动作，真人再摊一次双手",
+    "trigger": "样片的手收回时切到实拍起手帧",
+    "exit": "两枚标记落稳就让真人继续讲",
+    "fallback": "动作不匹配时先切回正脸再演示",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "双窗收走，星芒和光线切回横屏实景"
+      },
+      {
+        "frame": 10,
+        "action": "两只手从身前打开"
+      },
+      {
+        "frame": 24,
+        "action": "金蓝辉光对准左右掌心"
+      },
+      {
+        "frame": 30,
+        "action": "金牌先弹起，蓝牌随后落掌"
+      }
+    ],
+    "duration_frames": 61,
+    "category": "手势",
+    "template": null,
+    "original_in": "00:27.50",
+    "original_out": "00:29.53"
+  },
+  {
+    "id": "01H",
+    "title": "从少量样本扩到整批",
+    "intent": "从少量样本扩到整批",
+    "shoot": "录下第一组缩略图和完整目录",
+    "trigger": "说到新增时从首排向外扩展",
+    "exit": "数量可辨后把整墙交给下个镜头",
+    "fallback": "用列表滚动和实际总数",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "从实景让出文件夹位置"
+      },
+      {
+        "frame": 19,
+        "action": "卡片从夹口扇形弹开"
+      },
+      {
+        "frame": 36,
+        "action": "数到三，三张参考随手错开"
+      },
+      {
+        "frame": 90,
+        "action": "补样片，缩略图快速排成五列四行"
+      },
+      {
+        "frame": 120,
+        "action": "数量落定，整墙移向下段"
+      }
+    ],
+    "duration_frames": 149,
+    "category": "流程",
+    "template": null,
+    "original_in": "00:29.53",
+    "original_out": "00:34.50"
+  },
+  {
+    "id": "01I",
+    "title": "把散落材料收进一个工具",
+    "intent": "把散落材料收进一个工具",
+    "shoot": "准备素材目录与整理后的工作界面",
+    "trigger": "说到整理时缩拢缩略图，工具名出现时展开界面",
+    "exit": "播放头扫过一次便切到实操",
+    "fallback": "切换整理前后两张同尺寸截图",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "接住上段排满的素材墙"
+      },
+      {
+        "frame": 18,
+        "action": "缩小并归并成一摞"
+      },
+      {
+        "frame": 59,
+        "action": "核心案例依次压入屏幕"
+      },
+      {
+        "frame": 80,
+        "action": "工作区打开，选动效、调时长"
+      },
+      {
+        "frame": 98,
+        "action": "播放头扫动，专属剪辑台落题"
+      }
+    ],
+    "duration_frames": 133,
+    "category": "流程",
+    "template": null,
+    "original_in": "00:34.50",
+    "original_out": "00:38.93"
+  },
+  {
+    "id": "01J",
+    "title": "从拍摄到发送",
+    "intent": "从拍摄到发送",
+    "shoot": "录按下拍摄键、说话和提交的连续动作",
+    "trigger": "镜头对上录制键时起，提交时最后一项点亮",
+    "exit": "确认上传完成后转入结果",
+    "fallback": "仅留录制与提交两处实拍",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "相机取景框、REC 和电量接管实景"
+      },
+      {
+        "frame": 7,
+        "action": "麦克风波形随说话跳动"
+      },
+      {
+        "frame": 59,
+        "action": "选题、写稿、成片逐项点亮"
+      },
+      {
+        "frame": 90,
+        "action": "示例小图依次挂到任务旁"
+      },
+      {
+        "frame": 127,
+        "action": "让出对话区，切到聊天"
+      },
+      {
+        "frame": 177,
+        "action": "气泡打字，圆形发送键收尾"
+      }
+    ],
+    "duration_frames": 233,
+    "category": "流程",
+    "template": null,
+    "original_in": "00:38.93",
+    "original_out": "00:46.70"
+  },
+  {
+    "id": "01K",
+    "title": "逐个划掉多余环节",
+    "intent": "逐个划掉多余环节",
+    "shoot": "沿用开场的物件与摆放次序",
+    "trigger": "否定词落下时只划掉对应一项",
+    "exit": "最后留下仍需执行的一步",
+    "fallback": "直接保留删减后的清单",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "空心“不需要”和安装包回场"
+      },
+      {
+        "frame": 23,
+        "action": "插件接上，第一张打红线甩走"
+      },
+      {
+        "frame": 48,
+        "action": "最后一张任务卡出现，同时划掉第二项"
+      },
+      {
+        "frame": 72,
+        "action": "第三条划线完成，保留结论"
+      }
+    ],
+    "duration_frames": 93,
+    "category": "转折",
+    "template": null,
+    "original_in": "00:46.70",
+    "original_out": "00:49.80"
+  },
+  {
+    "id": "01L",
+    "title": "翻回最早一条记录",
+    "intent": "翻回最早一条记录",
+    "shoot": "先遮敏，再录从列表回到目标句的过程",
+    "trigger": "提到最初的问题时停滚，亮起原句",
+    "exit": "划线到句末后切回讲解",
+    "fallback": "用已裁好的短句截图",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "历史对话截图扇形铺开"
+      },
+      {
+        "frame": 60,
+        "action": "翻动卡片，向前找起点"
+      },
+      {
+        "frame": 68,
+        "action": "百叶式切换到原记录"
+      },
+      {
+        "frame": 84,
+        "action": "压暗旁文，原句抬起放大"
+      },
+      {
+        "frame": 103,
+        "action": "黄色选中和薄荷划线扫过"
+      }
+    ],
+    "duration_frames": 147,
+    "category": "录屏",
+    "template": null,
+    "original_in": "00:49.80",
+    "original_out": "00:54.70"
+  },
+  {
+    "id": "02A",
+    "title": "一问带出画面和声音",
+    "intent": "一问带出画面和声音",
+    "shoot": "真人两旁各留一块区域",
+    "trigger": "第一个问题亮画格，第二个问题亮波形",
+    "exit": "选定一侧作为下一镜入口",
+    "fallback": "切两次实拍细节并依次标注",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "双问号从头旁蹦出"
+      },
+      {
+        "frame": 32,
+        "action": "环线绕出标题区"
+      },
+      {
+        "frame": 47,
+        "action": "版本字样出现，笔划擦亮"
+      },
+      {
+        "frame": 129,
+        "action": "一边展开倾斜画格"
+      },
+      {
+        "frame": 152,
+        "action": "另一边升起波形，画面和声音对齐"
+      },
+      {
+        "frame": 211,
+        "action": "下划线带出下一问"
+      }
+    ],
+    "duration_frames": 230,
+    "category": "开场",
+    "template": null,
+    "original_in": "00:54.70",
+    "original_out": "01:02.37"
+  },
+  {
+    "id": "02B",
+    "title": "手动时跟随还是停下再弹",
+    "intent": "手动时跟随还是停下再弹",
+    "shoot": "拍一次完整托掌，复制成两段同速视频",
+    "trigger": "第一遍在停掌后弹牌，第二遍从抬腕时开始跟",
+    "exit": "两次停在同一高度，揭示先后关系",
+    "fallback": "用起势、停住两张定格做对照",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "倒回同一个托掌动作"
+      },
+      {
+        "frame": 29,
+        "action": "A 版出现，手的轨迹伸长"
+      },
+      {
+        "frame": 54,
+        "action": "停下并标出停点"
+      },
+      {
+        "frame": 93,
+        "action": "数字从停点弹起"
+      },
+      {
+        "frame": 137,
+        "action": "第二遍回到抬腕起始帧"
+      },
+      {
+        "frame": 171,
+        "action": "数字沿弧线跟随掌心上升"
+      }
+    ],
+    "duration_frames": 212,
+    "category": "对比",
+    "template": null,
+    "original_in": "01:02.37",
+    "original_out": "01:09.43"
+  },
+  {
+    "id": "02C",
+    "title": "听清声音落在哪一帧",
+    "intent": "听清声音落在哪一帧",
+    "shoot": "保留一次有明显接触声的原视频",
+    "trigger": "播放线到接触帧时停旁白，听原声",
+    "exit": "峰值经过后再解释",
+    "fallback": "没有清楚原声就只标接触帧",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "耳边扩散声波，抛出“哪一下”"
+      },
+      {
+        "frame": 45,
+        "action": "竖版样片与音轨推入"
+      },
+      {
+        "frame": 65,
+        "action": "播放线和秒表定位"
+      },
+      {
+        "frame": 89,
+        "action": "暂停旁白，单独播放接触声"
+      },
+      {
+        "frame": 108,
+        "action": "波形继续推进，保留动作标记供对照"
+      }
+    ],
+    "duration_frames": 127,
+    "category": "拆解",
+    "template": null,
+    "original_in": "01:09.43",
+    "original_out": "01:13.67"
+  },
+  {
+    "id": "02D",
+    "title": "把多次查找换成一步操作",
+    "intent": "把多次查找换成一步操作",
+    "shoot": "录下旧搜索路径和新拖放动作",
+    "trigger": "说到原流程时列候选，转折时拖进新入口",
+    "exit": "附件状态确定后撤光标",
+    "fallback": "用一张旧流程图接新操作录屏",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "搜索框滑进"
+      },
+      {
+        "frame": 20,
+        "action": "“关键数字动画”逐字输入"
+      },
+      {
+        "frame": 55,
+        "action": "候选词条分层冒出"
+      },
+      {
+        "frame": 93,
+        "action": "页面向侧面扫走"
+      },
+      {
+        "frame": 112,
+        "action": "文件缩略图拖向聊天框"
+      },
+      {
+        "frame": 141,
+        "action": "附件吸附，发送确认"
+      }
+    ],
+    "duration_frames": 174,
+    "category": "对比",
+    "template": null,
+    "original_in": "01:13.67",
+    "original_out": "01:19.47"
+  },
+  {
+    "id": "02E",
+    "title": "把一秒拆成三帧",
+    "intent": "把一秒拆成三帧",
+    "shoot": "取起势、接触、结果三个真实画格",
+    "trigger": "说到先后时暂停播放，逐帧定位",
+    "exit": "标完顺序后原速重放",
+    "fallback": "降速一次，直接让人看动作",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "连续画面散成关键帧"
+      },
+      {
+        "frame": 11,
+        "action": "依次标出生效前、接触时和完成后的时间"
+      },
+      {
+        "frame": 31,
+        "action": "放大手的位置和数字的起点"
+      },
+      {
+        "frame": 53,
+        "action": "下方波形跟上，标出先后"
+      },
+      {
+        "frame": 76,
+        "action": "高亮结论并退出"
+      }
+    ],
+    "duration_frames": 94,
+    "category": "拆解",
+    "template": null,
+    "original_in": "01:19.47",
+    "original_out": "01:22.60"
+  },
+  {
+    "id": "02F",
+    "title": "同一刻度比两组数",
+    "intent": "同一刻度比两组数",
+    "shoot": "确认对象、单位、起点与两次测量值",
+    "trigger": "读第一组立基线，读第二组伸出另一条",
+    "exit": "条形停止后留够读数的时间",
+    "fallback": "没有数值就并排展示两种结果",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "会员卡转入，掠过高光"
+      },
+      {
+        "frame": 51,
+        "action": "相同条件固定在上方"
+      },
+      {
+        "frame": 82,
+        "action": "切到统一刻度"
+      },
+      {
+        "frame": 110,
+        "action": "第一条作为基准"
+      },
+      {
+        "frame": 149,
+        "action": "第二条用同一比例伸长到实测值"
+      },
+      {
+        "frame": 167,
+        "action": "两条并列停稳，手势强调差距"
+      }
+    ],
+    "duration_frames": 206,
+    "category": "对比",
+    "template": "compare",
+    "original_in": "01:22.60",
+    "original_out": "01:29.47"
+  },
+  {
+    "id": "02G",
+    "title": "一边看细节一边看效果",
+    "intent": "一边看细节一边看效果",
+    "shoot": "录一处局部细节和一次完整回放",
+    "trigger": "分析时放大左侧，验证时只播放右侧",
+    "exit": "回放结束后收回放大镜",
+    "fallback": "先给局部静帧，再全屏放一遍",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "实景让出两侧"
+      },
+      {
+        "frame": 25,
+        "action": "放大镜扫过视频细节"
+      },
+      {
+        "frame": 62,
+        "action": "另一侧试剪片段接连叠起"
+      },
+      {
+        "frame": 79,
+        "action": "回放标志循环一次"
+      },
+      {
+        "frame": 101,
+        "action": "两侧收回，口播下结论"
+      }
+    ],
+    "duration_frames": 134,
+    "category": "对比",
+    "template": null,
+    "original_in": "01:29.47",
+    "original_out": "01:33.93"
+  },
+  {
+    "id": "02H",
+    "title": "查原页面的限制",
+    "intent": "查原页面的限制",
+    "shoot": "从入口录到有依据的说明行",
+    "trigger": "鼠标停到目标行时压暗旁文",
+    "exit": "限定条件读完后恢复上下文",
+    "fallback": "截取相邻两行，保留标题",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "主页和三张预览入场"
+      },
+      {
+        "frame": 33,
+        "action": "指针点开入口"
+      },
+      {
+        "frame": 63,
+        "action": "真对话放大，真人缩入侧下圆窗"
+      },
+      {
+        "frame": 79,
+        "action": "问句浮起，周围变暗"
+      },
+      {
+        "frame": 113,
+        "action": "黄色逐段扫到“全部内容”"
+      },
+      {
+        "frame": 162,
+        "action": "回复里的限制用红线指出"
+      }
+    ],
+    "duration_frames": 207,
+    "category": "录屏",
+    "template": null,
+    "original_in": "01:33.93",
+    "original_out": "01:40.83"
+  },
+  {
+    "id": "02I",
+    "title": "筛选后发出",
+    "intent": "筛选后发出",
+    "shoot": "录候选列表、选中状态和接收区域",
+    "trigger": "勾选时缩略图脱离列表，放手时吸附",
+    "exit": "看到已发送再切走",
+    "fallback": "用选中前后的真实列表",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "从一排候选中发出三张"
+      },
+      {
+        "frame": 19,
+        "action": "错落入位，逐张确认"
+      },
+      {
+        "frame": 38,
+        "action": "目标输入框亮起"
+      },
+      {
+        "frame": 48,
+        "action": "卡片缩成附件并排进入"
+      },
+      {
+        "frame": 61,
+        "action": "点击发送，画面接下段"
+      }
+    ],
+    "duration_frames": 77,
+    "category": "流程",
+    "template": null,
+    "original_in": "01:40.83",
+    "original_out": "01:43.40"
+  },
+  {
+    "id": "03A",
+    "title": "从第一个入口开始教",
+    "intent": "从第一个入口开始教",
+    "shoot": "慢速录完整点击路径，保留等待",
+    "trigger": "招呼观众跟做后进入全屏，逐次指向当前按钮",
+    "exit": "确认页出现后停一下",
+    "fallback": "拆成有顺序的步骤截图",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "真人示意观众跟做，标题从旁边出现"
+      },
+      {
+        "frame": 49,
+        "action": "进入演示界面"
+      },
+      {
+        "frame": 64,
+        "action": "新对话开启"
+      },
+      {
+        "frame": 107,
+        "action": "指针打开模型菜单，选中一项"
+      },
+      {
+        "frame": 179,
+        "action": "选取一条视频，上传进度走完"
+      },
+      {
+        "frame": 213,
+        "action": "发送键亮起并点下"
+      }
+    ],
+    "duration_frames": 242,
+    "category": "录屏",
+    "template": null,
+    "original_in": "01:43.40",
+    "original_out": "01:51.47"
+  },
+  {
+    "id": "03B",
+    "title": "指出一小段的起止",
+    "intent": "指出一小段的起止",
+    "shoot": "在时间线上实际拉出要讲的选区",
+    "trigger": "报起点时锁左端，报终点时锁右端",
+    "exit": "只回放选中范围",
+    "fallback": "用两个时间标记代替拖动",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "问句像引用纸条一样送入"
+      },
+      {
+        "frame": 34,
+        "action": "时间胶片展开"
+      },
+      {
+        "frame": 52,
+        "action": "两端选框夹住一小段"
+      },
+      {
+        "frame": 86,
+        "action": "金色秒表放大“目标时长”"
+      },
+      {
+        "frame": 99,
+        "action": "手掌打开，刻度绕秒表一圈"
+      }
+    ],
+    "duration_frames": 134,
+    "category": "拆解",
+    "template": null,
+    "original_in": "01:51.47",
+    "original_out": "01:55.93"
+  },
+  {
+    "id": "03C",
+    "title": "一个重音带动多个层次",
+    "intent": "一个重音带动多个层次",
+    "shoot": "备好原声、带字版与无字版",
+    "trigger": "先听关键字，再分次标出推镜、文字与贴纸",
+    "exit": "撤标记后整句原速播放",
+    "fallback": "只拆最影响理解的一层",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "左侧样片播放，转录字跟着亮"
+      },
+      {
+        "frame": 17,
+        "action": "对准主播说的那个字"
+      },
+      {
+        "frame": 41,
+        "action": "镜头前推，提示切点"
+      },
+      {
+        "frame": 74,
+        "action": "大字在人物身后冒出，贴纸接力"
+      },
+      {
+        "frame": 124,
+        "action": "特效圈选，四项标注依次立住"
+      },
+      {
+        "frame": 159,
+        "action": "一起收回"
+      }
+    ],
+    "duration_frames": 173,
+    "category": "拆解",
+    "template": null,
+    "original_in": "01:55.93",
+    "original_out": "02:01.70"
+  },
+  {
+    "id": "03D",
+    "title": "把泛泛的问题变具体",
+    "intent": "把泛泛的问题变具体",
+    "shoot": "写出对象、任务、条件、期望结果",
+    "trigger": "每说出一项就补一个短词",
+    "exit": "组合成能直接照做的完整句子",
+    "fallback": "在一张静态示例上分段划线",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "“关键句”从两侧合起，闪星"
+      },
+      {
+        "frame": 45,
+        "action": "亮出要完成的任务"
+      },
+      {
+        "frame": 69,
+        "action": "补上具体观众"
+      },
+      {
+        "frame": 112,
+        "action": "补上数值或资源限制"
+      },
+      {
+        "frame": 163,
+        "action": "补齐场景与时段"
+      },
+      {
+        "frame": 204,
+        "action": "引出“使用方法”"
+      }
+    ],
+    "duration_frames": 252,
+    "category": "流程",
+    "template": null,
+    "original_in": "02:01.70",
+    "original_out": "02:10.10"
+  },
+  {
+    "id": "03E",
+    "title": "沿手势叠出台阶",
+    "intent": "沿手势叠出台阶",
+    "shoot": "手从低向高移动，台阶一侧留空",
+    "trigger": "手腕经过每个高度时加一层",
+    "exit": "最上层接下一张图表",
+    "fallback": "沿固定刻度逐格亮起",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "真人留出下方空间"
+      },
+      {
+        "frame": 8,
+        "action": "第一颗方块从手旁冒出"
+      },
+      {
+        "frame": 25,
+        "action": "第二层错拍垒高"
+      },
+      {
+        "frame": 40,
+        "action": "台阶顺着手势升起"
+      },
+      {
+        "frame": 52,
+        "action": "放大接到整组方块"
+      }
+    ],
+    "duration_frames": 70,
+    "category": "手势",
+    "template": null,
+    "original_in": "02:10.10",
+    "original_out": "02:12.43"
+  },
+  {
+    "id": "03F",
+    "title": "用同一组方块讲增减",
+    "intent": "用同一组方块讲增减",
+    "shoot": "用同口径准备增加与减少两个例子",
+    "trigger": "说到相反变化时让增量改为移出",
+    "exit": "方块回到同一基准线再报数",
+    "fallback": "同一网格顺序播两次",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "左侧建立增长示例"
+      },
+      {
+        "frame": 32,
+        "action": "计数器起跳，网格建立"
+      },
+      {
+        "frame": 55,
+        "action": "金色方块依次向上堆"
+      },
+      {
+        "frame": 105,
+        "action": "画面分成左右两块"
+      },
+      {
+        "frame": 119,
+        "action": "方块沿弧线转移到自己的案例"
+      },
+      {
+        "frame": 146,
+        "action": "反转方向，为扣减做准备"
+      }
+    ],
+    "duration_frames": 198,
+    "category": "转折",
+    "template": null,
+    "original_in": "02:12.43",
+    "original_out": "02:19.03"
+  },
+  {
+    "id": "03G",
+    "title": "把总量拆成等份",
+    "intent": "把总量拆成等份",
+    "shoot": "确认总量、单格含义和单位",
+    "trigger": "先报总量，再抽出一格解释比例",
+    "exit": "网格排齐后留给扣减镜头",
+    "fallback": "只画总量条，保留同一零点",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "大数字起势，建立总额"
+      },
+      {
+        "frame": 21,
+        "action": "分成三十个独立小格"
+      },
+      {
+        "frame": 44,
+        "action": "抽出一格，写明它代表的数量"
+      },
+      {
+        "frame": 81,
+        "action": "排齐整板，准备扣减"
+      }
+    ],
+    "duration_frames": 119,
+    "category": "数据",
+    "template": null,
+    "original_in": "02:19.03",
+    "original_out": "02:23.00"
+  },
+  {
+    "id": "03H",
+    "title": "扣掉一项后还剩多少",
+    "intent": "扣掉一项后还剩多少",
+    "shoot": "给出非负总量和本次实际扣减",
+    "trigger": "说出扣减项时让格子退场，余量同步变化",
+    "exit": "余量定住后再接表情",
+    "fallback": "用一行减法保留结果与单位",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "一笔费用切入，格子批量退场"
+      },
+      {
+        "frame": 27,
+        "action": "余量计数快速下落"
+      },
+      {
+        "frame": 48,
+        "action": "格子减到目标面积，放大剩余值"
+      },
+      {
+        "frame": 54,
+        "action": "补上一项尚未计入的开销"
+      },
+      {
+        "frame": 100,
+        "action": "切回表情，给反应留一拍"
+      }
+    ],
+    "duration_frames": 148,
+    "category": "数据",
+    "template": "budget",
+    "original_in": "02:23.00",
+    "original_out": "02:27.93"
+  },
+  {
+    "id": "03I",
+    "title": "把口播交给工具",
+    "intent": "把口播交给工具",
+    "shoot": "录本人选文件、拖放和上传完成",
+    "trigger": "拖动起始时露出缩略图，松手时对准落点",
+    "exit": "进度结束后才进入下一步",
+    "fallback": "保留入口和完成状态两帧",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "回到真人，原片卡从侧面滑入"
+      },
+      {
+        "frame": 13,
+        "action": "露出素材缩略图与音轨"
+      },
+      {
+        "frame": 36,
+        "action": "拖进对话上传区"
+      },
+      {
+        "frame": 47,
+        "action": "进度完成，附件就位"
+      },
+      {
+        "frame": 69,
+        "action": "发送，转到试剪要求"
+      }
+    ],
+    "duration_frames": 89,
+    "category": "录屏",
+    "template": null,
+    "original_in": "02:27.93",
+    "original_out": "02:30.90"
+  },
+  {
+    "id": "03J",
+    "title": "约定一段可验收的小样",
+    "intent": "约定一段可验收的小样",
+    "shoot": "准备交付要求与实际播放器",
+    "trigger": "按口播顺序列原声、内容与时长",
+    "exit": "出现可播放的结果后再打勾",
+    "fallback": "没导出时只展示要求，别标已完成",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "第一行锁住原声"
+      },
+      {
+        "frame": 36,
+        "action": "第二行关联刚拆出的思路"
+      },
+      {
+        "frame": 70,
+        "action": "时长标记跳到要求的秒数"
+      },
+      {
+        "frame": 108,
+        "action": "播放器卡片落位"
+      },
+      {
+        "frame": 129,
+        "action": "清单完成，播放键亮起"
+      }
+    ],
+    "duration_frames": 166,
+    "category": "流程",
+    "template": null,
+    "original_in": "02:30.90",
+    "original_out": "02:36.43"
+  },
+  {
+    "id": "04A",
+    "title": "喜欢一个点却不满意整体",
+    "intent": "喜欢一个点却不满意整体",
+    "shoot": "拍认可与犹豫两种自然反应",
+    "trigger": "肯定词先亮局部，转折词切回全貌",
+    "exit": "表情停住再抛出原因",
+    "fallback": "在同一版上圈出满意和待改位置",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "接上期方块，翻成一颗心"
+      },
+      {
+        "frame": 22,
+        "action": "亮起肯定的闪星"
+      },
+      {
+        "frame": 61,
+        "action": "第一版成片以拍立得落下"
+      },
+      {
+        "frame": 94,
+        "action": "真人切到漫画底，露出犹豫的表情"
+      },
+      {
+        "frame": 141,
+        "action": "三张样片排成胶片"
+      },
+      {
+        "frame": 167,
+        "action": "问号落在样本数量旁"
+      }
+    ],
+    "duration_frames": 216,
+    "category": "转折",
+    "template": null,
+    "original_in": "02:36.43",
+    "original_out": "02:43.63"
+  },
+  {
+    "id": "04B",
+    "title": "让人看懂补充了什么",
+    "intent": "让人看懂补充了什么",
+    "shoot": "完整录选择、上传和结果列表",
+    "trigger": "文件被选中时推近，上传完成后才展示整批",
+    "exit": "落回原始记录让人核对",
+    "fallback": "只放大关键行，省去缩略图墙",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "文件上传录屏推近"
+      },
+      {
+        "frame": 22,
+        "action": "定位一排文件，亮出选择动作"
+      },
+      {
+        "frame": 43,
+        "action": "缩略图逐行排成网格"
+      },
+      {
+        "frame": 97,
+        "action": "框住实际记录，切回对话"
+      },
+      {
+        "frame": 137,
+        "action": "提亮追加说明所在的一行"
+      },
+      {
+        "frame": 187,
+        "action": "原有样本与新增文件合并展示"
+      }
+    ],
+    "duration_frames": 218,
+    "category": "录屏",
+    "template": "spot",
+    "original_in": "02:43.63",
+    "original_out": "02:50.90"
+  },
+  {
+    "id": "04C",
+    "title": "定位并回放指定片段",
+    "intent": "定位并回放指定片段",
+    "shoot": "录选中条目、跳转时间、按下回放",
+    "trigger": "念到目标时先定文件，再定时间",
+    "exit": "点击后切到完整播放区",
+    "fallback": "直接放选区，附原始时间标记",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "在缩略图里找目标"
+      },
+      {
+        "frame": 25,
+        "action": "星标选中目标条目"
+      },
+      {
+        "frame": 49,
+        "action": "选中的卡飞到播放器"
+      },
+      {
+        "frame": 77,
+        "action": "影片编号定住，胶片展开"
+      },
+      {
+        "frame": 105,
+        "action": "翻牌计时器停在所选时间点"
+      },
+      {
+        "frame": 132,
+        "action": "指针点下重播"
+      }
+    ],
+    "duration_frames": 160,
+    "category": "录屏",
+    "template": null,
+    "original_in": "02:50.90",
+    "original_out": "02:56.23"
+  },
+  {
+    "id": "04D",
+    "title": "看和听是否在同一拍",
+    "intent": "看和听是否在同一拍",
+    "shoot": "保存有原声的动作片段与时间线",
+    "trigger": "播放线对准动作时同时标注波形",
+    "exit": "旁白让出一次完整回放",
+    "fallback": "原速和慢速各播一次，慢速静音",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "画框缩进目标细节"
+      },
+      {
+        "frame": 25,
+        "action": "波形与画面对齐"
+      },
+      {
+        "frame": 42,
+        "action": "画面、声音、同步位置依次点亮"
+      },
+      {
+        "frame": 60,
+        "action": "样片放大，留出播放线"
+      },
+      {
+        "frame": 71,
+        "action": "播一遍原片原声"
+      }
+    ],
+    "duration_frames": 125,
+    "category": "拆解",
+    "template": null,
+    "original_in": "02:56.23",
+    "original_out": "03:00.40"
+  },
+  {
+    "id": "04E",
+    "title": "从许多做法里选一种",
+    "intent": "从许多做法里选一种",
+    "shoot": "挑几张差异清楚的旧例",
+    "trigger": "列举末尾暂停翻牌，托住要追问的一张",
+    "exit": "只留即将比较的版本",
+    "fallback": "一张拼图加一个选框",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "信封、方格、词条、成绩卡先后亮相"
+      },
+      {
+        "frame": 30,
+        "action": "四例组成历次作品墙"
+      },
+      {
+        "frame": 70,
+        "action": "“前一版”卡压到最前"
+      },
+      {
+        "frame": 95,
+        "action": "手势截住画面，提出新问题"
+      },
+      {
+        "frame": 119,
+        "action": "画面收束到待比较的版本"
+      }
+    ],
+    "duration_frames": 141,
+    "category": "转折",
+    "template": null,
+    "original_in": "03:00.40",
+    "original_out": "03:05.10"
+  },
+  {
+    "id": "04F",
+    "title": "从反馈找到选择理由",
+    "intent": "从反馈找到选择理由",
+    "shoot": "准备同一内容的前后版本及差异",
+    "trigger": "说到取舍时拉开两版，圈出唯一变量",
+    "exit": "理由落定后撤掉次要版本",
+    "fallback": "只展示修改处的前后截图",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "原列表从圆形窗口展开"
+      },
+      {
+        "frame": 26,
+        "action": "心形标记和偏好词沿圆周转入"
+      },
+      {
+        "frame": 50,
+        "action": "聚焦“选择方案”"
+      },
+      {
+        "frame": 103,
+        "action": "本次精剪和前一版错位叠放"
+      },
+      {
+        "frame": 134,
+        "action": "两版拉开供判断"
+      },
+      {
+        "frame": 151,
+        "action": "用线标出真正影响取舍的修改意见"
+      }
+    ],
+    "duration_frames": 187,
+    "category": "对比",
+    "template": null,
+    "original_in": "03:05.10",
+    "original_out": "03:11.33"
+  },
+  {
+    "id": "04G",
+    "title": "揭晓候选方案",
+    "intent": "揭晓候选方案",
+    "shoot": "准备能打开的物件，另备候选画面",
+    "trigger": "说出揭晓词时开盖，画面向两侧分散",
+    "exit": "候选进入比较位后撤去容器",
+    "fallback": "沿一道竖缝揭开两个选项",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "先露出一句悬念"
+      },
+      {
+        "frame": 16,
+        "action": "盒体转入，盖子颤一下"
+      },
+      {
+        "frame": 41,
+        "action": "关键词下落，盒盖弹开"
+      },
+      {
+        "frame": 46,
+        "action": "三张竖版卡和光束冲出"
+      },
+      {
+        "frame": 79,
+        "action": "卡片朝左右分走"
+      }
+    ],
+    "duration_frames": 92,
+    "category": "转折",
+    "template": null,
+    "original_in": "03:11.33",
+    "original_out": "03:14.40"
+  },
+  {
+    "id": "04H",
+    "title": "双手拉开两个选项",
+    "intent": "双手拉开两个选项",
+    "shoot": "双掌从中央向两侧打开，手腕完整入镜",
+    "trigger": "双手起动时两窗跟随，停手时固定标签",
+    "exit": "放大到两边都能看清再开始比较",
+    "fallback": "直接用等宽双窗",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "“开始”招呼观众"
+      },
+      {
+        "frame": 18,
+        "action": "同一句原片在中间出现"
+      },
+      {
+        "frame": 37,
+        "action": "两张小样向手掌靠近"
+      },
+      {
+        "frame": 51,
+        "action": "沿左右两侧展开成双门"
+      },
+      {
+        "frame": 77,
+        "action": "A、B 徽标固定，提问"
+      },
+      {
+        "frame": 98,
+        "action": "放大到同屏播放尺寸"
+      }
+    ],
+    "duration_frames": 120,
+    "category": "手势",
+    "template": null,
+    "original_in": "03:14.40",
+    "original_out": "03:18.40"
+  },
+  {
+    "id": "04I",
+    "title": "同一句展示两种步骤排法",
+    "intent": "同一句展示两种步骤排法",
+    "shoot": "两份样片锁同一起点，只保留一路声音",
+    "trigger": "第二步出现时一侧保留第一步，另一侧替换",
+    "exit": "答案公布前保持等亮",
+    "fallback": "同一时刻定格对比",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "接住双窗，锁定同一句口播与中间音轨"
+      },
+      {
+        "frame": 38,
+        "action": "左右进入第一个条件"
+      },
+      {
+        "frame": 61,
+        "action": "左边留住前项，右边更新"
+      },
+      {
+        "frame": 90,
+        "action": "审核条件出现，形成可见差别"
+      },
+      {
+        "frame": 146,
+        "action": "下一步落定，两边同步到结论"
+      },
+      {
+        "frame": 176,
+        "action": "两侧保持同亮，等观众判断"
+      }
+    ],
+    "duration_frames": 223,
+    "category": "对比",
+    "template": null,
+    "original_in": "03:18.40",
+    "original_out": "03:25.83"
+  },
+  {
+    "id": "05A",
+    "title": "选择后说明理由",
+    "intent": "选择后说明理由",
+    "shoot": "沿用双窗末帧，补录一句解释",
+    "trigger": "说出选择后再移走另一侧，保留选择依据",
+    "exit": "理由可见后还给真人",
+    "fallback": "两张截图里只放大被选的区域",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "承接双窗末帧，金线移走未选的一侧"
+      },
+      {
+        "frame": 6,
+        "action": "箭头转向选中的窗口并打勾"
+      },
+      {
+        "frame": 47,
+        "action": "选中画面中的最后一步放大"
+      },
+      {
+        "frame": 63,
+        "action": "前两步仍在原位，勾线强调"
+      },
+      {
+        "frame": 87,
+        "action": "消息卡从中间升起、轻震后撤走"
+      },
+      {
+        "frame": 134,
+        "action": "“可以衔接”随大勾弹出"
+      }
+    ],
+    "duration_frames": 176,
+    "category": "对比",
+    "template": null,
+    "original_in": "03:25.83",
+    "original_out": "03:31.70"
+  },
+  {
+    "id": "05B",
+    "title": "三步讲完还能回看第一步",
+    "intent": "三步讲完还能回看第一步",
+    "shoot": "人物靠一侧，另一侧留三行字的空间",
+    "trigger": "每个动作词亮一行，前面两行保留",
+    "exit": "第三步说完停到能从头读一遍",
+    "fallback": "把三行做成固定字幕，只移动强调色",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "把选择结果交给真人"
+      },
+      {
+        "frame": 19,
+        "action": "短标题落位，补上选择依据"
+      },
+      {
+        "frame": 36,
+        "action": "右侧完成三步的逐项入场"
+      },
+      {
+        "frame": 69,
+        "action": "图钉逐个固定前两步"
+      },
+      {
+        "frame": 93,
+        "action": "第三步打勾，前两步依然可读"
+      },
+      {
+        "frame": 116,
+        "action": "持续展示完整路径"
+      }
+    ],
+    "duration_frames": 131,
+    "category": "流程",
+    "template": "flow",
+    "original_in": "03:31.70",
+    "original_out": "03:36.07"
+  },
+  {
+    "id": "05C",
+    "title": "指出哪些固定、哪些能换",
+    "intent": "指出哪些固定、哪些能换",
+    "shoot": "准备同一版式的两个主题",
+    "trigger": "先圈固定区，再替换中间内容",
+    "exit": "切完后再看一次整体排版",
+    "fallback": "两张图快速交替，角落保持对齐",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "压暗示例，单独圈出真人小窗"
+      },
+      {
+        "frame": 31,
+        "action": "放大底部双语字幕"
+      },
+      {
+        "frame": 60,
+        "action": "展示两处位置不动"
+      },
+      {
+        "frame": 69,
+        "action": "切到另一主题，替换中间动画"
+      },
+      {
+        "frame": 97,
+        "action": "复位看完整样片"
+      }
+    ],
+    "duration_frames": 128,
+    "category": "对比",
+    "template": null,
+    "original_in": "03:36.07",
+    "original_out": "03:40.33"
+  },
+  {
+    "id": "05D",
+    "title": "换窗口后信息还在吗",
+    "intent": "换窗口后信息还在吗",
+    "shoot": "录旧页面和新窗口，先遮掉私密文字",
+    "trigger": "提到换环境时翻走旧记录，留下空输入区",
+    "exit": "问题说完再展示实际测试",
+    "fallback": "用空白示意页，明确标注示意",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "旧消息层叠向后翻"
+      },
+      {
+        "frame": 15,
+        "action": "高亮过去聊过的偏好"
+      },
+      {
+        "frame": 35,
+        "action": "推出新对话空白页"
+      },
+      {
+        "frame": 51,
+        "action": "光标停在输入处"
+      },
+      {
+        "frame": 67,
+        "action": "在空白输入区上方提出接续问题"
+      }
+    ],
+    "duration_frames": 102,
+    "category": "转折",
+    "template": null,
+    "original_in": "03:40.33",
+    "original_out": "03:43.73"
+  },
+  {
+    "id": "05E",
+    "title": "从长片中留一段样片",
+    "intent": "从长片中留一段样片",
+    "shoot": "录真实选区、裁切和另存",
+    "trigger": "剪刀落在实际两端，显示新片时长",
+    "exit": "看到单独文件再给完成状态",
+    "fallback": "以进出点清单代替剪刀动画",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "原记录与被选版本归位"
+      },
+      {
+        "frame": 20,
+        "action": "真实回复从叠页翻到正面"
+      },
+      {
+        "frame": 54,
+        "action": "选中片段延展成胶片"
+      },
+      {
+        "frame": 80,
+        "action": "在选区两端落剪，显示片段时长"
+      },
+      {
+        "frame": 112,
+        "action": "片段缩成样片文件"
+      },
+      {
+        "frame": 135,
+        "action": "保存完成，勾号收尾"
+      }
+    ],
+    "duration_frames": 148,
+    "category": "录屏",
+    "template": null,
+    "original_in": "03:43.73",
+    "original_out": "03:48.67"
+  },
+  {
+    "id": "05F",
+    "title": "把反馈变成检查单",
+    "intent": "把反馈变成检查单",
+    "shoot": "把意见改成能看见或听见的标准",
+    "trigger": "每说一项就写一行，核过后才打勾",
+    "exit": "最后保留可执行的检查项",
+    "fallback": "只给一条修改前后对照",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "夹板滑入，标题贴上"
+      },
+      {
+        "frame": 8,
+        "action": "字行随笔划出现"
+      },
+      {
+        "frame": 25,
+        "action": "关键要求被选中"
+      },
+      {
+        "frame": 41,
+        "action": "逐行勾选，整页归档"
+      }
+    ],
+    "duration_frames": 61,
+    "category": "流程",
+    "template": null,
+    "original_in": "03:48.67",
+    "original_out": "03:50.70"
+  },
+  {
+    "id": "05G",
+    "title": "让散乱资料变成手册",
+    "intent": "让散乱资料变成手册",
+    "shoot": "准备若干封面、分类和整理后的目录",
+    "trigger": "提到归类时让卡片按用途合并",
+    "exit": "分页完成后打开一页看内容",
+    "fallback": "滚动真实目录，停在目标分类",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "样片封面错落铺开"
+      },
+      {
+        "frame": 18,
+        "action": "相片卡洗牌并聚拢"
+      },
+      {
+        "frame": 45,
+        "action": "数量汇合，卡片对齐"
+      },
+      {
+        "frame": 66,
+        "action": "讲解、流程、数字、转场、音效按用途分开"
+      },
+      {
+        "frame": 83,
+        "action": "分页签伸出，书脊合拢"
+      },
+      {
+        "frame": 114,
+        "action": "线圈手册亮相"
+      }
+    ],
+    "duration_frames": 148,
+    "category": "流程",
+    "template": null,
+    "original_in": "03:50.70",
+    "original_out": "03:55.63"
+  },
+  {
+    "id": "05H",
+    "title": "点一下播放演示",
+    "intent": "点一下播放演示",
+    "shoot": "给按钮留位，食指点下再收回，另录演示",
+    "trigger": "指尖碰到虚拟按钮那帧压下，下一帧开始演示",
+    "exit": "演示播完回到原按钮",
+    "fallback": "全屏用真实鼠标点击，不叠手指",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "真人和手册分区，预览键露出"
+      },
+      {
+        "frame": 19,
+        "action": "指尖靠近按钮"
+      },
+      {
+        "frame": 35,
+        "action": "预览键受压，切入演示区"
+      },
+      {
+        "frame": 49,
+        "action": "日历从起点逐格点亮"
+      },
+      {
+        "frame": 72,
+        "action": "计数到目标日期，补足剩余区间"
+      },
+      {
+        "frame": 98,
+        "action": "动画回到手册卡"
+      }
+    ],
+    "duration_frames": 123,
+    "category": "手势",
+    "template": null,
+    "original_in": "03:55.63",
+    "original_out": "03:59.73"
+  },
+  {
+    "id": "05I",
+    "title": "让观众听见反馈声",
+    "intent": "让观众听见反馈声",
+    "shoot": "录下按键和完整回声，口播留空",
+    "trigger": "按住试听键后才让声音响，亮点跟随实际峰值",
+    "exit": "尾音落完再恢复人声",
+    "fallback": "现场已有提示音就沿用原声",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "切换到手册里的试听卡"
+      },
+      {
+        "frame": 10,
+        "action": "手指与按钮靠拢"
+      },
+      {
+        "frame": 24,
+        "action": "按钮压下，音量条升起"
+      },
+      {
+        "frame": 36,
+        "action": "让旁白与其他提示声暂时退出"
+      },
+      {
+        "frame": 48,
+        "action": "保留试听原声，亮点跟随三次声响"
+      }
+    ],
+    "duration_frames": 81,
+    "category": "录屏",
+    "template": null,
+    "original_in": "03:59.73",
+    "original_out": "04:02.43"
+  },
+  {
+    "id": "05J",
+    "title": "同时亮出两项成果",
+    "intent": "同时亮出两项成果",
+    "shoot": "两侧留白，各备一张结果图",
+    "trigger": "说到两项名称时分别推到手旁",
+    "exit": "两边停稳后一起收走",
+    "fallback": "两张缩略图加短标签",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "样片和手册从两侧回到手旁"
+      },
+      {
+        "frame": 10,
+        "action": "两边稳定，真人概括两项成果"
+      },
+      {
+        "frame": 35,
+        "action": "两件成果一起退出"
+      }
+    ],
+    "duration_frames": 50,
+    "category": "收尾",
+    "template": null,
+    "original_in": "04:02.43",
+    "original_out": "04:04.10"
+  },
+  {
+    "id": "05K",
+    "title": "把选中项放回资料库",
+    "intent": "把选中项放回资料库",
+    "shoot": "手从选中位置指向收纳位置",
+    "trigger": "指尖移动时让卡片折起并移向目标",
+    "exit": "进入目录后只留下收录状态",
+    "fallback": "录一次真实收藏操作",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "两条约定以编号气泡出现"
+      },
+      {
+        "frame": 35,
+        "action": "聚焦第一条"
+      },
+      {
+        "frame": 64,
+        "action": "视频缩略图被星标"
+      },
+      {
+        "frame": 79,
+        "action": "卡片沿指尖折起"
+      },
+      {
+        "frame": 100,
+        "action": "纸飞机飞向资料夹"
+      },
+      {
+        "frame": 125,
+        "action": "归档说明高亮，文件夹出现完成标志"
+      }
+    ],
+    "duration_frames": 163,
+    "category": "手势",
+    "template": null,
+    "original_in": "04:04.10",
+    "original_out": "04:09.53"
+  },
+  {
+    "id": "05L",
+    "title": "记住一条短口令",
+    "intent": "记住一条短口令",
+    "shoot": "留出一行空间，把口令压到几个字",
+    "trigger": "每个重读字落成一个键，末尾划线",
+    "exit": "整句能读完以后再切",
+    "fallback": "固定短句只高亮可替换部分",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "第二条约定抬起"
+      },
+      {
+        "frame": 16,
+        "action": "场记板合上"
+      },
+      {
+        "frame": 48,
+        "action": "口令逐键弹出"
+      },
+      {
+        "frame": 87,
+        "action": "铅笔线划过可替换的部分"
+      },
+      {
+        "frame": 97,
+        "action": "标明本次选定的名称"
+      },
+      {
+        "frame": 140,
+        "action": "只换名称，保留固定动作词"
+      }
+    ],
+    "duration_frames": 186,
+    "category": "收尾",
+    "template": "keys",
+    "original_in": "04:09.53",
+    "original_out": "04:15.73"
+  },
+  {
+    "id": "05M",
+    "title": "把多份材料带到下一次",
+    "intent": "把多份材料带到下一次",
+    "shoot": "录归档前的列表和接收端的目录",
+    "trigger": "说到移交时按顺序框选、合并、转入目标",
+    "exit": "打开目标文件再结束",
+    "fallback": "仅列必要的文件名与用途",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "历次修改卡和交付文件依次叠起"
+      },
+      {
+        "frame": 42,
+        "action": "用两个无身份图标表示交接"
+      },
+      {
+        "frame": 69,
+        "action": "转入实录文件区"
+      },
+      {
+        "frame": 83,
+        "action": "文件区按交付顺序列齐"
+      },
+      {
+        "frame": 124,
+        "action": "框出开工说明位置"
+      },
+      {
+        "frame": 141,
+        "action": "文件合成压缩包，飞往另一端"
+      }
+    ],
+    "duration_frames": 177,
+    "category": "流程",
+    "template": null,
+    "original_in": "04:15.73",
+    "original_out": "04:21.63"
+  },
+  {
+    "id": "05N",
+    "title": "把前一段的成果接到下一段",
+    "intent": "把前一段的成果接到下一段",
+    "shoot": "取前段结尾和下段开头相同的动作",
+    "trigger": "交付物落稳时推入其中一个画面",
+    "exit": "停在与下段同位置的手势",
+    "fallback": "用同一张静帧做接头",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "压缩包落地，下一条影片展开"
+      },
+      {
+        "frame": 6,
+        "action": "前一版胶片亮相"
+      },
+      {
+        "frame": 18,
+        "action": "推近片头，第一次托掌再现"
+      },
+      {
+        "frame": 42,
+        "action": "数字牌进入画面，准备倒带"
+      }
+    ],
+    "duration_frames": 72,
+    "category": "转折",
+    "template": null,
+    "original_in": "04:21.63",
+    "original_out": "04:24.03"
+  },
+  {
+    "id": "06A",
+    "title": "从成片倒回拍摄提示",
+    "intent": "从成片倒回拍摄提示",
+    "shoot": "取成片动作和拍摄时的提示稿",
+    "trigger": "提出怎么拍时倒带，停在提示词所在行",
+    "exit": "读完动作要求后切实拍",
+    "fallback": "成片下方并排放一句动作提示",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "从上段定格的动作开始倒带"
+      },
+      {
+        "frame": 12,
+        "action": "胶片后退到拍摄前"
+      },
+      {
+        "frame": 18,
+        "action": "提词器页面推近"
+      },
+      {
+        "frame": 37,
+        "action": "对准动作提示行"
+      },
+      {
+        "frame": 44,
+        "action": "单独提亮双手怎么摊开"
+      },
+      {
+        "frame": 62,
+        "action": "放大读完，准备回真人"
+      }
+    ],
+    "duration_frames": 94,
+    "category": "拆解",
+    "template": null,
+    "original_in": "04:24.03",
+    "original_out": "04:27.17"
+  },
+  {
+    "id": "06B",
+    "title": "两次托掌各走一条路径",
+    "intent": "两次托掌各走一条路径",
+    "shoot": "双掌依次抬起，手腕从起点到终点都入画",
+    "trigger": "在起势、经过、停住三个位置校正每只手",
+    "exit": "两手放下前让牌子退场",
+    "fallback": "仅在停掌后的稳定段使用数字牌",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "真实底片侧移，第一只手入画"
+      },
+      {
+        "frame": 16,
+        "action": "第一枚金色标记靠近掌心"
+      },
+      {
+        "frame": 33,
+        "action": "第一掌抬起，路径追随掌心"
+      },
+      {
+        "frame": 61,
+        "action": "让出另一边位置"
+      },
+      {
+        "frame": 70,
+        "action": "第二枚蓝色标记跟着报数出现"
+      },
+      {
+        "frame": 100,
+        "action": "第二掌接住，双色轨迹分别归位"
+      }
+    ],
+    "duration_frames": 138,
+    "category": "手势",
+    "template": null,
+    "original_in": "04:27.17",
+    "original_out": "04:31.77"
+  },
+  {
+    "id": "06C",
+    "title": "从附件到一句指令",
+    "intent": "从附件到一句指令",
+    "shoot": "录输入和提交，确保文字可读",
+    "trigger": "附件加载好才开始打字，点击时送出",
+    "exit": "看到真实提交状态后切走",
+    "fallback": "保留一张输入完成的截图",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "录好的视频叠成附件"
+      },
+      {
+        "frame": 19,
+        "action": "卡片落入输入区"
+      },
+      {
+        "frame": 39,
+        "action": "短口令提示亮起，输入框抬起"
+      },
+      {
+        "frame": 69,
+        "action": "按口播节奏输入指令"
+      },
+      {
+        "frame": 103,
+        "action": "指尖下按与发送同拍"
+      },
+      {
+        "frame": 124,
+        "action": "消息飞出"
+      }
+    ],
+    "duration_frames": 134,
+    "category": "录屏",
+    "template": null,
+    "original_in": "04:31.77",
+    "original_out": "04:36.23"
+  },
+  {
+    "id": "06D",
+    "title": "依次展示三项交付",
+    "intent": "依次展示三项交付",
+    "shoot": "准备视频、字幕、封面各一份预览",
+    "trigger": "按报出的顺序亮相，每项只出现一次",
+    "exit": "全部对齐后留一拍",
+    "fallback": "三栏文件清单加实物缩略图",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "第一张视频卡入轨"
+      },
+      {
+        "frame": 12,
+        "action": "字幕文件接上，出现真实序号和时间"
+      },
+      {
+        "frame": 26,
+        "action": "封面翻到正面"
+      },
+      {
+        "frame": 36,
+        "action": "三件东西沿弧线同时排齐"
+      },
+      {
+        "frame": 55,
+        "action": "回执落位"
+      }
+    ],
+    "duration_frames": 79,
+    "category": "收尾",
+    "template": null,
+    "original_in": "04:36.23",
+    "original_out": "04:38.87"
+  },
+  {
+    "id": "06E",
+    "title": "把两组数放在掌心上方",
+    "intent": "把两组数放在掌心上方",
+    "shoot": "左右掌依次托起，各停一拍再收手",
+    "trigger": "一只手停稳出现一枚牌，第二只按实际间隔跟进",
+    "exit": "手开始落下之前撤牌",
+    "fallback": "用同刻度双条图",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "两次版本在斜面上交替"
+      },
+      {
+        "frame": 15,
+        "action": "旧卡转走，显示修订"
+      },
+      {
+        "frame": 38,
+        "action": "金蓝圆牌翻出厚度"
+      },
+      {
+        "frame": 54,
+        "action": "两枚数字牌转到正面，贴住掌心上方"
+      },
+      {
+        "frame": 65,
+        "action": "稳住后交给下一镜"
+      }
+    ],
+    "duration_frames": 83,
+    "category": "手势",
+    "template": "hands",
+    "original_in": "04:38.87",
+    "original_out": "04:41.63"
+  },
+  {
+    "id": "06F",
+    "title": "把门槛变成一道障碍",
+    "intent": "把门槛变成一道障碍",
+    "shoot": "备好需满足的条件和真实结果，侧向划手",
+    "trigger": "手臂经过时擦出判定线，逐一示范是否越过",
+    "exit": "判定明确便回到实际案例",
+    "fallback": "用刻度线标数值与门槛",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "手臂带出斜向警示条"
+      },
+      {
+        "frame": 14,
+        "action": "斜条擦入跑道"
+      },
+      {
+        "frame": 23,
+        "action": "标出跨栏与判定线"
+      },
+      {
+        "frame": 38,
+        "action": "参考成片原声接管"
+      },
+      {
+        "frame": 54,
+        "action": "示意物碰到障碍，停在判定点"
+      },
+      {
+        "frame": 95,
+        "action": "收回真实示例"
+      }
+    ],
+    "duration_frames": 111,
+    "category": "数据",
+    "template": null,
+    "original_in": "04:41.63",
+    "original_out": "04:45.33"
+  },
+  {
+    "id": "06G",
+    "title": "展示短口令背后的准备",
+    "intent": "展示短口令背后的准备",
+    "shoot": "先给短指令，再备好支持它的材料",
+    "trigger": "说到前期准备时翻转键帽，露出材料",
+    "exit": "归到几张可读的卡片后停住",
+    "fallback": "逐条标出必需的输入文件",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "回到真人，打字卡回场"
+      },
+      {
+        "frame": 21,
+        "action": "口令按字拆成一排键帽"
+      },
+      {
+        "frame": 38,
+        "action": "键帽翻面，露出背后的素材"
+      },
+      {
+        "frame": 59,
+        "action": "多轮胶片展开"
+      },
+      {
+        "frame": 82,
+        "action": "三根手指对上三张卡"
+      }
+    ],
+    "duration_frames": 107,
+    "category": "拆解",
+    "template": null,
+    "original_in": "04:45.33",
+    "original_out": "04:48.90"
+  },
+  {
+    "id": "06H",
+    "title": "从工作现场切到休息",
+    "intent": "从工作现场切到休息",
+    "shoot": "录按停和起身取杯两个动作",
+    "trigger": "快门落下短暂停格，借身体转向切景",
+    "exit": "手碰到杯子时回归正常速度",
+    "fallback": "一次同方向动作切换",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "REC 和快门动作起头"
+      },
+      {
+        "frame": 11,
+        "action": "真人带白边切到黄底放射纹"
+      },
+      {
+        "frame": 22,
+        "action": "秒表和时间提示跳入"
+      },
+      {
+        "frame": 31,
+        "action": "斜切薄荷色画面，咖啡出现"
+      },
+      {
+        "frame": 39,
+        "action": "轻松的实拍姿态收尾"
+      }
+    ],
+    "duration_frames": 70,
+    "category": "转折",
+    "template": null,
+    "original_in": "04:48.90",
+    "original_out": "04:51.23"
+  },
+  {
+    "id": "06I",
+    "title": "验证固定字幕和声音",
+    "intent": "验证固定字幕和声音",
+    "shoot": "取两段同规则的视频与对应声轨",
+    "trigger": "先定位字幕，再让播放线经过声音落点",
+    "exit": "两段位置对齐后撤参考线",
+    "fallback": "并排放两个截图，原声分开听",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "调出原要求，定位字幕条"
+      },
+      {
+        "frame": 17,
+        "action": "加亮字幕原句和示例"
+      },
+      {
+        "frame": 33,
+        "action": "双语样式和声波进入同一框"
+      },
+      {
+        "frame": 49,
+        "action": "声音标记跟着原话亮起"
+      },
+      {
+        "frame": 69,
+        "action": "切换两份实例，对齐共同位置"
+      },
+      {
+        "frame": 102,
+        "action": "锁定后退回"
+      }
+    ],
+    "duration_frames": 112,
+    "category": "拆解",
+    "template": null,
+    "original_in": "04:51.23",
+    "original_out": "04:54.97"
+  },
+  {
+    "id": "06J",
+    "title": "用物件搭出使用场景",
+    "intent": "用物件搭出使用场景",
+    "shoot": "人物让出下方区域，备一件核心道具和两个细节",
+    "trigger": "手指向桌面时架起主物件，再逐个放细节",
+    "exit": "场景摆好后推向真实操作",
+    "fallback": "直接拍自己的桌面",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "真人指回自己的情况"
+      },
+      {
+        "frame": 16,
+        "action": "桌面底座从下方展开"
+      },
+      {
+        "frame": 28,
+        "action": "显示器立起，带出专业场景片段"
+      },
+      {
+        "frame": 40,
+        "action": "地球仪、书和学位帽相继归位"
+      },
+      {
+        "frame": 68,
+        "action": "小场景完整停留"
+      }
+    ],
+    "duration_frames": 93,
+    "category": "手势",
+    "template": null,
+    "original_in": "04:54.97",
+    "original_out": "04:58.07"
+  },
+  {
+    "id": "06K",
+    "title": "同一方法换三个场景",
+    "intent": "同一方法换三个场景",
+    "shoot": "每个场景准备一件能辨认的物件和结果",
+    "trigger": "每换一个用途就替换道具，核心动作保持一致",
+    "exit": "最后只留最贴近观众的例子",
+    "fallback": "用三张同构的结果图",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "留出两侧展示位"
+      },
+      {
+        "frame": 12,
+        "action": "第一件小道具预热"
+      },
+      {
+        "frame": 35,
+        "action": "相机拍出照片，爱心上浮"
+      },
+      {
+        "frame": 83,
+        "action": "面碗冒热气，面条被提起"
+      },
+      {
+        "frame": 117,
+        "action": "楼房立起，扩音器向外发声"
+      },
+      {
+        "frame": 170,
+        "action": "道具退场"
+      }
+    ],
+    "duration_frames": 181,
+    "category": "流程",
+    "template": null,
+    "original_in": "04:58.07",
+    "original_out": "05:04.10"
+  },
+  {
+    "id": "06L",
+    "title": "把许多选项收成一个起点",
+    "intent": "把许多选项收成一个起点",
+    "shoot": "从实际候选里选一个最容易试的",
+    "trigger": "说到只选一个时压暗其余，抬起目标",
+    "exit": "选中的一项留在下一镜起点",
+    "fallback": "用列表里的单选高亮",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "样片围绕数字排开"
+      },
+      {
+        "frame": 14,
+        "action": "一排卡旋转成环"
+      },
+      {
+        "frame": 33,
+        "action": "用红线划过过多的候选项"
+      },
+      {
+        "frame": 64,
+        "action": "收藏夹接住缩略图"
+      },
+      {
+        "frame": 93,
+        "action": "一张被星标抬起"
+      },
+      {
+        "frame": 110,
+        "action": "只留一个选项，高亮首个动作"
+      }
+    ],
+    "duration_frames": 163,
+    "category": "收尾",
+    "template": null,
+    "original_in": "05:04.10",
+    "original_out": "05:09.53"
+  },
+  {
+    "id": "06M",
+    "title": "把选中的素材送进输入框",
+    "intent": "把选中的素材送进输入框",
+    "shoot": "录一次从选择到附件就绪的过程",
+    "trigger": "缩略图从上一镜末位开始，松手时进入输入框",
+    "exit": "附件确认后光标出现",
+    "fallback": "从已选画面直接切到接收结果",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "承接上一张星标缩略图"
+      },
+      {
+        "frame": 17,
+        "action": "沿弧线进入附件区"
+      },
+      {
+        "frame": 28,
+        "action": "吸附并显示完成勾"
+      },
+      {
+        "frame": 42,
+        "action": "输入提示出现"
+      },
+      {
+        "frame": 57,
+        "action": "三个等待圆点让出提问位"
+      }
+    ],
+    "duration_frames": 72,
+    "category": "录屏",
+    "template": null,
+    "original_in": "05:09.53",
+    "original_out": "05:11.93"
+  },
+  {
+    "id": "06N",
+    "title": "留一句能照做的话",
+    "intent": "留一句能照做的话",
+    "shoot": "最后一句拆成背景、问题和行动三行",
+    "trigger": "短句随停顿分行，最后一个动词换色",
+    "exit": "说完让整句再停一拍，不叠新标题",
+    "fallback": "整句常驻，只划出下一步",
+    "beats": [
+      {
+        "frame": 0,
+        "action": "第一行交代背景"
+      },
+      {
+        "frame": 37,
+        "action": "第二行补上问题"
+      },
+      {
+        "frame": 69,
+        "action": "强调最重要的动作"
+      },
+      {
+        "frame": 95,
+        "action": "划线突出可以立刻试的一步"
+      },
+      {
+        "frame": 132,
+        "action": "输入具体的行动提示"
+      },
+      {
+        "frame": 172,
+        "action": "手势带出最后半句"
+      },
+      {
+        "frame": 192,
+        "action": "放大最后的动词，剪刀合拢"
+      },
+      {
+        "frame": 212,
+        "action": "进度线完成，留屏读完"
+      }
+    ],
+    "duration_frames": 251,
+    "category": "收尾",
+    "template": "type",
+    "original_in": "05:11.93",
+    "original_out": "05:20.30"
+  }
+]

@@ -1,0 +1,121 @@
+{
+  "source": "examples/stage.mp4",
+  "overlays": [
+    {
+      "file": "assets/layers/flow.mov",
+      "start": 0,
+      "end": 4,
+      "x": 0,
+      "y": 0,
+      "width": 1280
+    },
+    {
+      "file": "assets/layers/badge.mov",
+      "start": 4,
+      "end": 8,
+      "x": 0,
+      "y": 0,
+      "width": 1280
+    },
+    {
+      "file": "assets/layers/budget.mov",
+      "start": 8,
+      "end": 12,
+      "x": 0,
+      "y": 0,
+      "width": 1280
+    },
+    {
+      "file": "assets/layers/compare.mov",
+      "start": 12,
+      "end": 16,
+      "x": 0,
+      "y": 0,
+      "width": 1280
+    },
+    {
+      "file": "assets/layers/hands.mov",
+      "start": 16,
+      "end": 20,
+      "x": 0,
+      "y": 0,
+      "width": 1280
+    },
+    {
+      "file": "assets/layers/spot.mov",
+      "start": 20,
+      "end": 24,
+      "x": 0,
+      "y": 0,
+      "width": 1280
+    },
+    {
+      "file": "assets/layers/keys.mov",
+      "start": 24,
+      "end": 28,
+      "x": 0,
+      "y": 0,
+      "width": 1280
+    },
+    {
+      "file": "assets/layers/type.mov",
+      "start": 28,
+      "end": 32,
+      "x": 0,
+      "y": 0,
+      "width": 1280
+    }
+  ],
+  "sfx": [
+    {
+      "file": "assets/sfx/S001.wav",
+      "at": 0.61,
+      "gain": 0.45
+    },
+    {
+      "file": "assets/sfx/S006.wav",
+      "at": 4.23,
+      "gain": 0.36
+    },
+    {
+      "file": "assets/sfx/S002.wav",
+      "at": 7.81,
+      "gain": 0.28
+    },
+    {
+      "file": "assets/sfx/S003.wav",
+      "at": 9.58,
+      "gain": 0.35
+    },
+    {
+      "file": "assets/sfx/S001.wav",
+      "at": 12.53,
+      "gain": 0.37
+    },
+    {
+      "file": "assets/sfx/S001.wav",
+      "at": 16.46,
+      "gain": 0.44
+    },
+    {
+      "file": "assets/sfx/S001.wav",
+      "at": 18.05,
+      "gain": 0.4
+    },
+    {
+      "file": "assets/sfx/S004.wav",
+      "at": 21.11,
+      "gain": 0.42
+    },
+    {
+      "file": "assets/sfx/S003.wav",
+      "at": 24.5,
+      "gain": 0.35
+    },
+    {
+      "file": "assets/sfx/S005.wav",
+      "at": 30.98,
+      "gain": 0.42
+    }
+  ]
+}

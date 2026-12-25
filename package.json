@@ -1,0 +1,14 @@
+{
+  "name": "open-talk-motion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline Chinese talking-head shot planner and transparent motion editor",
+  "license": "MIT",
+  "scripts": {
+    "render": "node scripts/render.cjs",
+    "stage": "node scripts/stage.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name=viewport content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data: blob:; media-src 'self' file: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'">
+<title>改字做动效 · Open Talk Motion</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f4;color:#14221f;font:14px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+header{display:flex;align-items:center;gap:20px;background:#15241f;color:white;padding:13px 4vw;min-height:68px}
+a{text-decoration:none;color:#057657}header a{color:#9dffd5;font-size:14px}header strong{font-size:18px;font-weight:620}header span{margin-left:auto;color:#b6c5bf;font-size:13px}main{padding:20px clamp(22px,4vw,80px) 40px;max-width:1720px;margin:auto}
+nav{display:grid;grid-template-columns:repeat(8,1fr);gap:9px;padding-bottom:16px}button,input,select,label.file{color:inherit;font:inherit;min-width:0;border:1px solid #dbe4df;background:#fff;border-radius:9px;padding:8px 12px}button,select,label.file{cursor:pointer}button:hover,label.file:hover{background:#edf6f1;border-color:#acccba}button:disabled{cursor:progress;opacity:.5}button.active{color:#095e47;background:#d5f8e7;border-color:#77d7a9}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #26a579;outline-offset:2px}nav button{font-weight:600;font-size:14px;padding:9px 10px;text-align:left;white-space:nowrap}nav button small{display:block;color:#698077;font:12px ui-monospace,Menlo,monospace;margin:0 0 2px}nav button.active small{color:#00855c}
+.layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(332px,1fr);gap:20px;align-items:start}.left{min-width:0;position:sticky;top:12px}.view,.right,.tip{border-radius:16px;overflow:hidden;border:1px solid #e0e6e1}.view{background:#101916;color:white}.window{width:100%;aspect-ratio:16/9;min-height:215px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#101816}.window.portrait{height:min(62vh,640px);aspect-ratio:auto}.window.portrait .frame{height:100%;width:auto}.frame{width:100%;aspect-ratio:16/9;position:relative;overflow:hidden;cursor:crosshair;touch-action:manipulation}.frame.grid{background:repeating-conic-gradient(#293834 0% 25%,#22312d 0% 50%) 50%/32px 32px}.frame.dark{background:radial-gradient(ellipse at 50% 80%,#21435a,#101822)}.frame.light{background:#e8e2d9}.frame canvas,.frame video,.frame img,.frame .root{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}.root{pointer-events:none}.control,.actions,.source,.opts,.between,.row{display:flex;align-items:center;gap:10px}.between{justify-content:space-between}.control{padding:10px 13px;background:#101816;color:#e7efe9}.control input{flex:1}.control button,.control select{font-size:13px;color:white;background:#20362d;border-color:#355143;padding:6px 12px}.control button:hover{background:#345548}.mono{font:12px ui-monospace,Menlo,monospace}.right,.tip{background:#fff;padding:20px}.tip{margin-top:14px}.right h1{font-size:22px;line-height:1.35;letter-spacing:-.4px}.right h1,p,.tip h3{margin:0}.right p,.tip p,.note,small{font-size:13px;color:#60726b}.tip p{line-height:1.78}.tip h3{font-size:15px}.right .between{margin-bottom:7px}.right button,.tip button{font-size:13px}.right .between button{padding:4px 9px}.right hr{border:0;border-top:1px solid #e4ebe6;margin:13px 0}.source{justify-content:space-between;flex-wrap:wrap;margin:13px 0}.source button,.source select,label.file{padding:6px 10px;font-size:13px}.source select{max-width:118px}.source .row{gap:8px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:9px 12px;margin:14px 0}.fields label{font-size:12px;color:#425b51}.fields label.lead{grid-column:1/-1}.fields input,.row select{width:100%;padding:7px 10px;margin-top:3px;color:#152821;background:#f7faf8}.row label{flex:1;min-width:0;font-size:13px}.range{display:grid;grid-template-columns:92px 1fr 43px;gap:8px;align-items:center;margin:8px 0;font-size:13px}.range output{text-align:right;font:12px ui-monospace,Menlo,monospace;color:#476555}input[type=range]{border:0;background:none;padding:4px 0;accent-color:#22ae79;margin:0;width:100%;cursor:pointer}input[type=color]{padding:3px 4px;background:#fff;width:45px;height:30px;cursor:pointer}.toolbar{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}.toolbar button{font-size:12px;padding:5px 10px}.actions{flex-wrap:wrap;gap:8px;margin:14px 0 8px}.actions button{flex:1;font-size:13px;padding:10px 8px;font-weight:600;white-space:nowrap}.actions button:first-child{flex:1.32;color:#093b2c;background:#88edbc;border-color:#77dcac}.actions button:first-child:hover{background:#6ed9a6}.smsg{font-size:12px;line-height:1.7;color:#50655c;margin:7px 0}.warn{color:#8c410b;background:#fff0d9;border-radius:8px;padding:9px 12px;font-size:13px}.alert{display:flex;align-items:center;gap:10px;border:1px solid #c6e8d5;background:#effbf5;line-height:1.5;padding:8px 10px;border-radius:10px;color:#1c6849}progress{width:100%;accent-color:#25b67c}details{margin-top:15px}summary{cursor:pointer;font-weight:600;font-size:13px;color:#325046}details p{margin:6px 0}.foot{font-size:12px;color:#6a7b73;margin-top:15px}.tip .row{flex-wrap:wrap;margin-top:10px;gap:10px}.tip a, .tip button{font-size:13px}.tip .row button{padding:5px 10px}.compact{font-size:12px;padding:5px 9px;color:#4b6a5a}#hint{font-size:12px;background:#f0f6f3;border-radius:8px;padding:8px 11px}.faint{color:#698177}[hidden]{display:none!important}#selecthand{display:flex;gap:9px}#selecthand button{flex:1;padding:5px}#sample-file{overflow-wrap:anywhere}.tip code{word-break:break-all}.ltr{text-align:right}
+@media(max-width:1100px){main{padding:16px}nav{gap:7px}nav button{font-size:13px;padding:8px}.layout{gap:13px;grid-template-columns:minmax(0,1.45fr) minmax(325px,1fr)}.right,.tip{padding:15px}}
+@media(max-width:830px){.layout{display:flex;flex-direction:column}.left,.right{width:100%}.left{position:static}.tip{margin-top:8px}.window.portrait{height:43vh}.window{min-height:unset}nav{display:flex;overflow:auto;scroll-snap-type:x proximity}nav button{min-width:99px;text-align:center;scroll-snap-align:start}.tip p{margin:2px 0}header span{display:none}header{min-height:56px;padding:10px 16px}main{padding:10px 12px 28px}.right .inputs,.row,.source{flex-wrap:wrap}.source{margin:10px 0}.tip .row{margin-top:5px}.actions button{min-height:40px}.control button,.control select{padding:4px 7px}.control{gap:6px;padding:9px 8px}.control select{max-width:76px}.source .row{flex-wrap:wrap}.fields input{font-size:16px}}@media(max-width:430px){header a{font-size:13px}header strong{font-size:17px}.tip{padding:13px}.mono{font-size:10px}.control select{max-width:56px}.range{grid-template-columns:84px 1fr 44px}.actions button{padding:8px 6px}.frame{background-size:18px 18px}} 
+.row label.file{flex:none;white-space:nowrap}.source>.row{flex:1}.source .file{flex:none!important;white-space:nowrap}.source select{max-width:135px}.source input[type=file]{display:none}.tip h3{flex-shrink:0}.tip .row a,.tip .row button{white-space:nowrap}.window .frame canvas,.window .frame video,.window .frame img{pointer-events:none}.window.portrait .frame{max-width:100%;max-height:100%}.tip .row{gap:6px 12px}.right .row label[for=accent]{white-space:nowrap}.warn{overflow-wrap:anywhere}.frame{isolation:isolate}.frame .root{z-index:1}@media(max-width:620px){.window.portrait{height:min(50vh,122vw)}.source .row{flex:1 1 200px}.source{gap:9px}.tip .row{gap:5px 12px}.actions button{font-size:12px}.actions button:first-child{flex:1.45}.source label.file{white-space:nowrap}.right h1{font-size:20px}.right .between .row{flex-wrap:nowrap}} body{background:#f2f4f0}nav button.active{box-shadow:inset 0 -3px #34b685}.view,.right,.tip{box-shadow:0 4px 18px #09252108}a:hover{text-decoration:underline}header{background:#10251f}header a{font-weight:700}</style></head>
+<body>
+<header><a href="../index.html">← Open Talk Motion</a><strong>动效编辑器</strong><span>8 款独立图层　·　30 帧 / 秒　·　本机导出</span></header>
+<main>
+<nav id="tabs" aria-label="选择一种动效"></nav>
+<div class="layout">
+<section class="left">
+ <div class="view">
+  <div id="window" class="window"><div id="frame" class="frame grid">
+    <video id="bgVideo" muted playsinline preload="metadata" hidden></video><img id="bgImage" alt="本机底图" hidden>
+    <div id="art" class="root" data-composition-id="talk-fx" data-duration="4" data-width="1920" data-height="1080"><canvas id="cv" width="1920" height="1080"></canvas></div>
+  </div></div>
+  <div class="control"><button id="play">播放</button><button id="restart" title="从第一帧开始">重播</button><input aria-label="预览位置" id="scrub" type="range" min=0 max=119 value=88 step=1><span id="time" class="mono">2.93 / 4.00</span>
+  <select id="speed" aria-label="预览速度"><option value="1">1×</option><option value=".5">0.5×</option><option value=".25">0.25×</option></select></div>
+ </div>
+ <div class="source"><div class="row"><label class="file">选底片试摆<input type="file" id="bg" accept="image/*,video/*" hidden></label><select id="background" aria-label="预览底色"><option value="grid">透明棋盘</option><option value="dark">深色底</option><option value="light">浅色底</option></select><button id="remove" hidden>移除底片</button></div><button id="keyshot">下载当前帧 PNG</button></div>
+ <div class="row" id="chooseTime" hidden><span class="faint">底片起点</span><input id="begin" type="range" step=".01" min=0 max=1 value=0><span id="beginValue" class="mono">0.00</span></div>
+ <div id="hint">在预览上点一下就能移动动效。底片只供试摆，不进入导出文件。</div>
+ <div class="tip"><div class="between"><h3 id="tiptitle">怎么用</h3><a id="study" target="_blank">查使用时机 ↗</a></div><p id="tiptext"></p><div class="row"><button id="listen">试听推荐声音</button><a id="soundsave" download>下载 WAV</a><a id="prores" target="_blank">预览示例图</a><audio id="sound" preload="none"></audio></div></div>
+</section>
+<section class="right">
+ <div class="between"><h1 id="title"></h1><button id="reset">还原示例</button></div><p id="desc"></p>
+ <div id="fields" class="fields"></div>
+ <div class="row"><label>成片画幅<select id="format"><option value="wide">16∶9　1920 × 1080</option><option value="tall">9∶16　1080 × 1920</option><option value="poster">3∶4　1080 × 1440</option></select></label><label>动效时长<select id="duration"></select></label></div>
+ <hr>
+ <div class="between"><b>位置与大小</b><div class="row"><label for="accent">强调色</label><input aria-label="强调颜色" type=color id=accent value="#76f2cb"></div></div>
+ <div id="selecthand" hidden><button data-hand="a">左牌</button><button data-hand="b">右牌</button></div>
+ <div id="ranges"></div>
+ <div class="toolbar" id="align"><button data-pos="left">靠左</button><button data-pos="center">居中</button><button data-pos="right">靠右</button><button data-pos="top">靠上</button></div>
+ <hr>
+ <div class="warn" id="warning" hidden></div>
+ <div class="actions"><button id="mov">导出透明 MOV</button><button id="zip">PNG 序列 ZIP</button><button id="save">保存参数</button></div>
+ <div id="work" hidden><progress value=0 max=120></progress><div class="between"><small id="status"></small><button id="abort">取消</button></div></div>
+ <div id="notice" class="alert" hidden></div>
+ <p class="smsg">只导出透明动效层，放在你的视频上方。声音单独取用。MOV 采用 PNG 编码，遇到不支持的剪辑软件可选 PNG 序列。</p>
+ <div class="toolbar"><label class="file" style="padding:4px 10px">载入参数<input type="file" accept=".json" id="restore" hidden></label><a id="html" class="compact" href="#" role="button">导出独立动画 HTML</a></div>
+ <details><summary>怎样接到自己的视频里</summary><p>先决定画幅和时间，把关键词、数值改成这期的内容。可选择一段本人录屏或口播做参照，点画面选落点。预览底片留在本机，不上传，不写进导出。</p><p>将导出的透明图层放到实拍视频上方。按口播重读字对齐，必要时移动或裁短。PNG 文件夹按图像序列、每秒 30 帧导入。底图、声音和人体跟踪需要在正式剪辑时单独处理。</p><p>保存参数可下次还原此处的排版和文字。独立动画 HTML 供浏览器回放和工程调用，内容自包含。默认示例是全高清横版。模板参数会记在本机浏览器，公用设备用完请还原示例。</p></details>
+</section>
+</div>
+<p class="foot">Open Talk Motion　/　选择底片只在本机预览。导出动效与声音分开，重新对齐真实手势、鼠标和口播。</p>
+</main>
+<script id="draw">const snippets={
+ flow:{name:'三步留屏',ref:'05B',summary:'讲到第三步，前两步还留在画面里。',fields:['流程名','第一步','第二步','第三步'],example:["整理照片", "按日期分组", "选出要保留的", "导出到相册"],spot:[72,45],sound:'S001',note:'把画面留在人物旁边。当前行用高亮，已经讲完的行变成对勾。'},
+ budget:{name:'方格扣减',ref:'03H',summary:'先定总量，再扣掉一笔，尾格按余量显示。',fields:['标题','总量','扣减','单位'],example:["还能存多少张？", "120", "75", "张"],spot:[71,48],sound:'S006',note:'固定 30 格。输入非负数，扣减不能超过总量。示例是演示数字，先替换成自己的数据。'},
+ type:{name:'分句打字',ref:'06N',summary:'逐行写出问题，最后一句换色停留。',fields:['第一行','第二行','强调句'],example:["先选一个相册，", "试着整理一组，", "再处理全部照片。"],spot:[29,48],sound:'S003',note:'留给观众一句能照抄的话。落到最后一行后再切走。'},
+ compare:{name:'两条对比',ref:'02F',summary:'用相同刻度对比两次结果，数值和条长一起变化。',fields:['问题','第一项','第一项数值','第二项','第二项数值','单位'],example:["整理同一组照片", "手动", "8", "批量", "3", "分钟"],spot:[30,46],sound:'S001',note:'先确认口径相同再画长短。两组数值按同一最大值计算。'},
+ hands:{name:'双掌数字牌',ref:'06E',summary:'金蓝两牌错拍升起，左右落点可以分开摆放。',fields:['左侧数字','左侧小字','右侧数字','右侧小字'],example:["12", "张原图", "4", "张保留"],spot:[24,61],sound:'S001',note:'载入底片，在两只手停下的位置各点一次。模板按设定位置弹出，不会自动跟踪手掌移动。'},
+ spot:{name:'局部聚焦',ref:'04B',summary:'压暗录屏四周，保留一个亮窗和手绘标记。',fields:['指引词'],example:["选择导出位置"],spot:[47,51],sound:'S004',note:'选入录屏做底，点击需要观众读的那一行，调节窗口大小。导出保留透明亮窗，隐私请在原视频另做遮盖。'},
+ keys:{name:'口令键帽',ref:'05L',summary:'口令逐键按下，最后两个字换色。',fields:['引导语','短口令'],example:["记住这一步", "先选再存"],spot:[32,46],sound:'S003',note:'推荐 4 到 8 个字。每个键独立下压，停在可读的位置，再划一条强调线。'},
+ badge:{name:'漫画叫停',ref:'01C',summary:'放射线打开，关键词像贴纸一样急停。',fields:['喊停词','小字'],example:["停一下！", "先检查原图"],spot:[28,43],sound:'S006',note:'放在举起的手旁边，实际人物由底片提供。可把总时长缩到两秒，用第一拍打断上一句。'}
+}
+const defaults=id=>{let p=snippets[id];return {id,words:[...p.example],x:p.spot[0],y:p.spot[1],x2:76,y2:61,w:39,h:15,scale:100,delay:43,dur:4,format:'wide',accent:'#76f2cb'}}
+const dim=format=>format==='tall'?[1080,1920]:format==='poster'?[1080,1440]:[1920,1080]
+function motion(canvas,settings,phase){
+ const v=settings,wd=v.words,ctx=canvas.getContext('2d',{alpha:true}),W=canvas.width,H=canvas.height,t=Math.max(0,Math.min(1,phase)),cyan=v.accent,white='#fffef6',lime='#ffdf54',deep='#10212a',black='#0d1723',gray='#afc5c8',blue='#84d7ff',red='#ff826d'
+ let clamp=x=>Math.max(0,Math.min(1,x)),r=(a,b)=>clamp((t-a)/(b-a)),ease=(a,b)=>1-(1-r(a,b))**3,io=(a,b)=>.5-Math.cos(Math.PI*r(a,b))*.5,
+ spring=(a,b)=>{let k=r(a,b)-1;return 1+(2.15*k+1.15)*k*k}, fade=1-io(.925,1),scale=v.scale/100*(v.id==='hands'&&W===1080?.75:1),cx=W*v.x/100,cy=H*v.y/100
+ const font=(n,w=800)=>w+' '+n+'px "PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif'
+ function box(x,y,w,h,rd,fill,stroke='',sw=2){if(w<.001||h<.001)return;ctx.beginPath();ctx.roundRect(x,y,w,h,Math.min(rd,w/2,h/2));if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=sw;ctx.stroke()}}
+ function circle(x,y,rad,fill,stroke='',sw=2){if(rad<=0)return;ctx.beginPath();ctx.arc(x,y,rad,0,Math.PI*2);if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=sw;ctx.stroke()}}
+ function line(points,c,sw=3){ctx.beginPath();ctx.moveTo(...points[0]);for(let p of points.slice(1))ctx.lineTo(...p);ctx.strokeStyle=c;ctx.lineWidth=sw;ctx.stroke()}
+ function text(s,x,y,size,fill,width,align='left',weight=780,stroke='',sw=0){
+  s=String(s);ctx.font=font(size,weight);let len=ctx.measureText(s).width;if(len>width){size=Math.max(10,Math.round(width/len*size*10)/10);ctx.font=font(size,weight)}
+  ctx.textAlign=align;ctx.textBaseline='middle';if(stroke){ctx.lineWidth=sw;ctx.strokeStyle=stroke;ctx.strokeText(s,x,y,width)}ctx.fillStyle=fill;ctx.fillText(s,x,y,width);return Math.min(width,ctx.measureText(s).width)
+ }
+ function scope(x,y,s,angle,alpha,fn){if(alpha<=.0001||s<=.0001)return;ctx.save();ctx.translate(x,y);ctx.scale(s,s);ctx.rotate(angle);ctx.globalAlpha*=clamp(alpha);fn();ctx.restore()}
+ function grad(x,y,x2,y2,a,b){let g=ctx.createLinearGradient(x,y,x2,y2);g.addColorStop(0,a);g.addColorStop(1,b);return g}
+ function panel(w,h){
+  ctx.save();ctx.shadowColor='#02070f59';ctx.shadowBlur=26;ctx.shadowOffsetY=12
+  box(-w/2,-h/2,w,h,42,grad(-w/2,-h/2,w*.3,h*.6,'#243b46f9','#0f1928fa'),'#647c85',2);ctx.restore()
+  line([[-w/2+46,-h/2+1],[-w/2+w*.48,-h/2+1]],cyan,3)
+ }
+ function mark(x,y,s,amt,color){
+  if(amt<=0)return
+  ctx.save();ctx.translate(x,y);ctx.scale(s,s);ctx.lineWidth=7;ctx.setLineDash([58]);ctx.lineDashOffset=58*(1-amt);line([[-16,0],[-6,11],[17,-14]],color,7);ctx.restore()
+ }
+ const fmt=n=>n.toLocaleString('zh-CN',{maximumFractionDigits:2}),num=i=>Math.max(0,Number(String(wd[i]||0).replace(/[,，\s]/g,''))||0)
+ function burst(x,y,size,col,at,span=.2,n=12){
+  const z=ease(at,at+span);if(!z||z>=1)return
+  for(let i=0;i<n;i++){
+   const a=i*2*Math.PI/n,l=size*(.5+((i*31+2)%17)/30),X=Math.cos(a)*l,Y=Math.sin(a)*l
+   line([[x+X*(.45+.55*z*z),y+Y*(.45+.55*z*z)],[x+X*(.47+.53*z),y+Y*(.47+.53*z)]],col,6*(1-z)+1.5)
+  }
+ }
+ ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,W,H);ctx.lineJoin='round';ctx.lineCap='round';ctx.save();ctx.globalAlpha=fade
+ const inc=ease(0,.13),out=io(.932,1)
+ function mount(draw){scope(cx,cy+55*(1-inc)-15*out,scale*(.93+.07*inc-.04*out),0,inc,draw)}
+ switch(v.id){
+ case 'flow':mount(()=>{
+  panel(812,608)
+  text(wd[0],-345,-219,53,white,555)
+  text(pad2(1+(t>=.32)+(t>=.52))+' / 03',345,-219,30,cyan,140,'right')
+  line([[-344,-161],[344,-161]],'#ffffff28',2)
+  let y=[-83,52,187],x=-302
+  line([[x,y[0]],[x,y[0]+(y[2]-y[0])*io(.19,.55)]],cyan,5)
+  for(let i=0;i<3;i++){
+   let z=.095+i*.208,k=ease(z,z+.11),done=ease(z+.185,z+.235)
+   scope(0,y[i],1,0,k,()=>{
+    circle(x,0,36,done>.3?cyan:lime,deep,6)
+    text(i+1,x,0,34,black,50,'center')
+    let left=-225+64*(1-k)
+    box(left, -50,562,101,20,done>.5?'#213e41':white,done>.5?'#47746c':'#ffffff',2)
+    text(wd[i+1],left+32,1,44,done>.5?'#d0f6ed':deep,472)
+    if(done>.5)mark(300,0,.81,done,cyan)
+    else box(left+531,-28,9,56,5,cyan)
+   })
+  }
+ });break
+ case 'budget':mount(()=>{
+  panel(862,610);let a=num(1),d=Math.min(a,num(2)),p=io(.4,.745),left=a-d*p,fraction=a>0?(left/a):0,cost=1-p
+  text(wd[0],-371,-226,52,white,736)
+  text('总量 '+fmt(a)+wd[3],-369,-151,33,gray,410)
+  text('− '+fmt(d)+wd[3],369,-151,33,red,310,'right')
+  for(let j=0;j<30;j++){
+   let x=-370+j%10*75,y=-91+Math.floor(j/10)*67,step=.11+j*.0041,k=spring(step,step+.086),unit=clamp(30*fraction-j)
+   scope(x+32,y+27,k,0,k,()=>{box(-32,-27,64,54,10,'#2a3c48');if(unit>0){ctx.save();ctx.beginPath();ctx.rect(-32,-28,64*unit,56);ctx.clip();box(-32,-27,64,54,10,grad(0,-30,0,30,'#ffe795','#ffd13c'));ctx.restore()}})
+  }
+  line([[-370,130],[370,130]],'#ffffff33',2)
+  text('剩余',-369,211,43,gray,145)
+  scope(365,210,.9+ease(.39,.745)*.1,0,1,()=>text(fmt(Math.round(left*100)/100)+' '+wd[3],0,0,86,p>.96&&fraction<.2?red:cyan,575,'right',860))
+ });break
+ case 'type':mount(()=>{
+  panel(848,508);circle(-345,-185,14,cyan);circle(-300,-185,10,'#6c8c8b');text('操作提示',-263,-184,30,gray,400)
+  line([[-365,-132],[365,-132]],'#ffffff29',2)
+  let rows=wd.slice(0,3);rows.forEach((s,j)=>{
+   let start=.1+j*.185,k=r(start,start+.156),chars=Array.from(s),n=Math.floor(k*chars.length),y=-57+99*j,col=j===2?lime:white
+   if(t<start)return
+   ctx.font=font(60,780);let fs=Math.min(60,60*692/Math.max(1,ctx.measureText(s).width));let w=text(chars.slice(0,n).join(''),-361,y,fs,col,694)
+   if((t<start+.185||j===2)&&Math.cos(t*42)>.02)box(-347+w,y-fs*.49,5,fs,2,j===2?lime:cyan)
+   if(j===2)line([[-360,y+45],[-360+w*ease(.65,.8),y+41]],cyan,6)
+  })
+  let z=spring(.72,.84);scope(332,-185,z,0,z,()=>{circle(0,0,32,cyan);mark(0,0,.86,1,deep)})
+ });break
+ case 'compare':mount(()=>{
+  panel(866,588);text(wd[0],-369,-206,53,white,732)
+  line([[-369,-151],[369,-151]],'#ffffff24',2)
+  let max=Math.max(.0001,num(2),num(4))
+  for(let i=0;i<2;i++){
+   let y=-69+i*178,at=.13+i*.235,p=io(at,at+.245),v=num(2+2*i),color=i?cyan:lime
+   text(wd[1+2*i],-367,y,39,white,342)
+   scope(363,y,.88+.12*p,0,1,()=>text(fmt(Math.round(v*p*100)/100)+' '+wd[5],0,0,57,color,354,'right',830))
+   box(-369,y+52,736,47,16,'#293f4a')
+   let w=736*v/max*p
+   box(-369,y+52,w,47,16,color)
+   if(w>20)line([[-369+w-12,y+69],[-369+w-12,y+83]],'#ffffffaa',4)
+  }
+ });break
+ case 'hands':for(let i=0;i<2;i++){
+  let at=i?v.delay/100:.035,k=spring(at,at+.16),z=ease(at,at+.135),edge=i?'#548ddd':'#c17a23',fc=i?'#8ad8ff':'#ffda4f',x=i?W*v.x2/100:cx,y=i?H*v.y2/100:cy
+  scope(x,y+99*(1-z)-15*out,scale*k,(1-z)*(i?1:-1)*.33,z,()=>{
+   burst(0,0,236,fc,at+.08,.18,14)
+   ctx.scale(.24+.76*io(at,at+.12),1)
+   circle(0,9,153,edge,black,7)
+   circle(0,0,151,grad(0,-141,0,150,i?'#e9fcff':'#fff4c4',fc),deep,8)
+   circle(0,0,132,null,edge,4)
+   for(let j=0;j<30;j++){let a=j*Math.PI/15;line([[Math.cos(a)*116,Math.sin(a)*116],[Math.cos(a)*123,Math.sin(a)*123]],edge,2.2)}
+   text(wd[i*2],0,-16,110,deep,200,'center',900);text(wd[i*2+1],0,58,33,deep,145,'center',680)
+  })
+ }break
+ case 'spot':{
+  let z=ease(.03,.22),w=W*v.w/100*(1.13-.13*z),h=H*v.h/100*(1.25-.25*z),L=cx-w/2,T=cy-h/2
+  ctx.save();ctx.globalAlpha*=z;ctx.beginPath();ctx.rect(0,0,W,H);ctx.roundRect(L,T,w,h,18);ctx.fillStyle='#031622ae';ctx.fill('evenodd');box(L,T,w,h,18,null,cyan,6)
+  let flip=T<(105*scale+25),y=flip?T+h+72*scale:T-73*scale,bw=Math.min(w/scale,560,Math.max(160,Array.from(wd[0]).length*37+84))
+  scope(L+bw*scale/2,y+15*(1-z),scale,0,ease(.16,.26),()=>{box(-bw/2,-38,bw,76,16,lime,deep,4);text(wd[0],0,0,39,deep,bw-37,'center')})
+  let p=io(.28,.56)
+  if(p>.001)line([[L+20,T+h+13],[L+20+(w-40)*p,T+h+11]],lime,8)
+  let fx=L+w*(1-.11),fy=T+h*.5
+  scope(fx,fy,1,0,1-io(.56,.74),()=>{circle(0,0,11,cyan);circle(0,0,13+io(.25,.55)*31,null,cyan,3.5)})
+  ctx.restore()
+ }break
+ case 'keys':mount(()=>{
+  let chars=Array.from(wd[1]).slice(0,12),cw=Math.min(134,823/Math.max(1,chars.length)),w=chars.length*cw
+  text(wd[0],0,-137,54,white,713,'center',820,black,9)
+  chars.forEach((ch,i)=>{
+   let t0=.105+.41*i/chars.length,k=spring(t0,t0+.116),down=12*Math.sin(Math.PI*r(t0+.03,t0+.14)),accent=i>=chars.length-2
+   scope((i-(chars.length-1)*.5)*cw,down+33*(1-k),k,.04*(1-k),k,()=>{
+    let h=cw*.93;box(-cw*.46,-h*.5+13,cw*.92,h,cw*.15,accent?'#188865':'#ba7828',deep,5)
+    box(-cw*.46,-h*.5,cw*.92,h,cw*.15,accent?cyan:lime,deep,5)
+    text(ch,0,1,cw*.56,deep,cw*.75,'center',900)
+   })
+  })
+  let p=ease(.62,.79);if(p>.001)line([[-w/2,111],[-w/2+w*p,103]],cyan,9)
+ });break
+ case 'badge':{
+  let z=spring(0,.135);scope(cx,cy+36*(1-inc),scale*z,-.075-.19*(1-inc),inc,()=>{
+   burst(0,0,486,lime,.014,.24,20)
+   let w=Math.min(775,Math.max(370,Array.from(wd[0]).length*152))
+   scope(0,0,1,-.015,1,()=>{text(wd[0],5,22,155,deep,w,'center',900,deep,34);text(wd[0],0,0,155,lime,w,'center',900,white,33);text(wd[0],0,0,155,lime,w,'center',900,deep,18)})
+   let a=spring(.17,.3),bw=Math.min(610,Math.max(280,Array.from(wd[1]).length*48+90))
+   scope(51,150,a,.04,a,()=>{box(-bw/2,-45,bw,90,19,cyan,deep,7);text(wd[1],0,0,50,deep,bw-46,'center',840)})
+   scope(-w/2+23,-147,1,.12,1,()=>{for(let j=0;j<3;j++)line([[j*30-20,-10],[j*44-42,-54+(j===1?-21:0)]],white,14)})
+  })
+ }break
+ }
+ ctx.restore()
+}
+function pad2(n){return String(n).padStart(2,'0')}
+// The same time-to-pixels function drives playback, scrubbing and export.
+function initTrack(canvas,settings,root){
+ const [w,h]=dim(settings.format), values=JSON.parse(JSON.stringify(settings))
+ canvas.width=w;canvas.height=h
+ root.dataset.width=w;root.dataset.height=h;root.dataset.duration=String(values.dur)
+ let frame=0,playing=false,elapsed=0,rate=1,previous=0
+ const notify=Object.create(null)
+ function paint(pos){
+   elapsed=Math.max(0,Math.min(values.dur,pos))
+   motion(canvas,values,elapsed/values.dur)
+   notify.onUpdate?.()
+ }
+ function loop(now){
+   if(!playing)return
+   const delta=Math.max(0,now-previous)*rate/1000
+   previous=now
+   paint(elapsed+delta)
+   if(elapsed>=values.dur){api.pause();notify.onComplete?.()}
+   else if(playing)frame=requestAnimationFrame(loop)
+ }
+ const api={
+   pause(){playing=false;cancelAnimationFrame(frame);return api},
+   play(){if(playing)return api;playing=true;previous=performance.now();frame=requestAnimationFrame(loop);return api},
+   restart(){api.pause();paint(0);return api.play()},
+   time(value){if(value===undefined)return elapsed;paint(value);return api},
+   timeScale(value){if(value===undefined)return rate;rate=value;return api},
+   eventCallback(k,cb){notify[k]=cb;return api}
+ }
+ paint(0);return api
+}
+</script><script>const utf=s=>new TextEncoder().encode(s),u8=x=>new Uint8Array([x]),u16=x=>new Uint8Array([x>>>8,x]),u32=x=>new Uint8Array([x>>>24,x>>>16,x>>>8,x]),blank=x=>new Uint8Array(x),join=(...a)=>{let z=new Uint8Array(a.reduce((n,t)=>n+t.length,0)),p=0;for(let v of a){z.set(v,p);p+=v.length}return z},atom=(kind,...parts)=>join(u32(parts.reduce((n,t)=>n+t.length,8)),utf(kind),...parts)
+function quicktime(frames,W,H,fps=30){
+ const N=frames.length,sz=frames.reduce((v,f)=>v+f.length,0),ftyp=atom('ftyp',utf('qt  '),u32(0),utf('qt  '))
+ if(sz>0xfffffff0)throw new Error('文件过大，请缩短时长。')
+ const matrix=join(u32(65536),u32(0),u32(0),u32(0),u32(65536),u32(0),u32(0),u32(0),u32(1073741824))
+ const mvhd=atom('mvhd',blank(12),u32(fps),u32(N),u32(65536),u16(256),blank(10),matrix,blank(24),u32(2))
+ const tkhd=atom('tkhd',u32(7),blank(8),u32(1),u32(0),u32(N),blank(16),matrix,u32(W*65536),u32(H*65536))
+ const mdhd=atom('mdhd',blank(12),u32(fps),u32(N),u16(0),u16(0))
+ const hdlr=atom('hdlr',u32(0),utf('mhlr'),utf('vide'),blank(12),u8(5),utf('Video'))
+ const vmhd=atom('vmhd',u32(1),blank(8))
+ const dinf=atom('dinf',atom('dref',u32(0),u32(1),atom('url ',u32(1))))
+ const name='PNG with Alpha'
+ const sample=atom('png ',blank(6),u16(1),blank(4),utf('appl'),u32(0),u32(1024),u16(W),u16(H),u32(72*65536),u32(72*65536),u32(0),u16(1),u8(name.length),utf(name),blank(31-name.length),u16(32),u16(65535))
+ const stsd=atom('stsd',u32(0),u32(1),sample)
+ const stts=atom('stts',u32(0),u32(1),u32(N),u32(1))
+ const stsc=atom('stsc',u32(0),u32(1),u32(1),u32(N),u32(1))
+ const stsz=atom('stsz',u32(0),u32(0),u32(N),...frames.map(f=>u32(f.length)))
+ const stco=atom('stco',u32(0),u32(1),u32(ftyp.length+8))
+ const stbl=atom('stbl',stsd,stts,stsc,stsz,stco)
+ const minf=atom('minf',vmhd,dinf,stbl)
+ const trak=atom('trak',tkhd,atom('mdia',mdhd,hdlr,minf))
+ const moov=atom('moov',mvhd,trak)
+ return new Blob([ftyp,u32(sz+8),utf('mdat'),...frames,moov],{type:'video/quicktime'})
+}
+const little16=x=>new Uint8Array([x,x>>>8]),little32=x=>new Uint8Array([x,x>>>8,x>>>16,x>>>24])
+const crcTable=Uint32Array.from({length:256},(_,n)=>{for(let i=0;i<8;i++)n=(n&1)?0xedb88320^(n>>>1):n>>>1;return n>>>0})
+function crc(a){let n=0xffffffff;for(let i=0;i<a.length;i++)n=(n>>>8)^crcTable[(n^a[i])&255];return (n^0xffffffff)>>>0}
+function makeZip(files){
+ let body=[],directory=[],offset=0,le=little16,li=little32
+ for(const file of files){
+  let nm=utf(file.name),x=file.data,meta=join(le(20),le(2048),le(0),le(0),le(33),li(crc(x)),li(x.length),li(x.length),le(nm.length),le(0))
+  let h=join(li(0x04034b50),meta,nm)
+  body.push(h,x);directory.push(join(li(0x02014b50),le(20),meta,blank(10),li(offset),nm));offset+=h.length+x.length
+ }
+ let C=join(...directory),tail=join(li(0x06054b50),blank(4),le(files.length),le(files.length),li(C.length),li(offset),le(0))
+ return new Blob([...body,C,tail],{type:'application/zip'})
+}
+function png(canvas){return new Promise((done,fail)=>canvas.toBlob(blob=>blob?blob.arrayBuffer().then(v=>done(new Uint8Array(v))):fail(new Error('浏览器无法写入透明图层')),'image/png'))}
+
+'use strict';
+const id=s=>document.getElementById(s),all=s=>[...document.querySelectorAll(s)],cv=id('cv'),root=id('art'),entryKey='open-talk-motion.v1.',bgVid=id('bgVideo'),fmt=x=>Number(x).toFixed(2)
+let cfg,tl,playing=false,hand='a',cursor=0,exporting=false,abortFlag=false,backgroundUrl='',lastURL='',noStore=false,saved={}
+const shift=()=>cfg.id==='hands'&&hand==='b'?'2':''
+const slider=(title,k,lo,hi,u='%')=>`<label class="range"><span>${title}</span><input type="range" min="${lo}" max="${hi}" step=1 id="box-${k}" data-prop="${k}"><output id="o-${k}"></output></label>`
+const cleanNum=s=>Number(String(s).replace(/[,，\s]/g,''))
+function validate(){
+ let err='',w=cfg.words
+ let numbers=cfg.id==='budget'?[1,2]:cfg.id==='compare'?[2,4]:[]
+ if(w.some(s=>!s.trim()))err='请把这几个内容框填完。'
+ if(numbers.some(i=>!/^\d{1,10}(?:\.\d{1,2})?$/.test(w[i].replace(/[,，\s]/g,''))))err='数值请填非负数，最多两位小数，单位另填。'
+ else if(cfg.id==='budget'&&cleanNum(w[1])<=0)err='总量必须大于零。'
+ else if(cfg.id==='budget'&&cleanNum(w[2])>cleanNum(w[1]))err='扣减比总量大，请核对两个数。'
+ if(cfg.id==='hands'&&Math.hypot((cfg.x-cfg.x2)*cv.width/100,(cfg.y-cfg.y2)*cv.height/100)<310*cfg.scale/100*(cv.width===1080?.75:1))err='两枚牌靠得太近，请把它们分开或缩小。'
+ id('warning').textContent=err;id('warning').hidden=!err
+ for(let z of ['mov','zip','save','keyshot'])id(z).disabled=!!err||exporting
+ return !err
+}
+const limits={flow:[432,333],budget:[459,326],compare:[459,322],type:[452,275],keys:[452,224],hands:[170,170],badge:[429,248],spot:[0,0]}
+function fit(){
+ let [W,H]=dim(cfg.format),[sw,sh]=limits[cfg.id],m=cfg.id==='hands'&&W===1080?.75:1
+ if(sw&&sh)cfg.scale=Math.min(cfg.scale,Math.floor(Math.min((W-18)/(2*sw*m),(H-18)/(2*sh*m))*100))
+ let dx=Math.ceil(100*sw/W*cfg.scale*m/100),dy=Math.ceil(100*sh/H*cfg.scale*m/100)
+ if(cfg.id==='spot'){dx=Math.ceil(cfg.w*.5)+2;dy=Math.ceil(cfg.h*.5)+2}
+ function cp(x,min,max){return Math.max(min,Math.min(max,Math.round(x)))}
+ for(let s of ['','2']){cfg['x'+s]=cp(cfg['x'+s],dx,100-dx);cfg['y'+s]=cp(cfg['y'+s],dy,100-dy)}
+ return [dx,dy]
+}
+function remember(){
+ saved[cfg.id]=JSON.parse(JSON.stringify(cfg));try{localStorage.setItem(entryKey+cfg.id,JSON.stringify(cfg))}catch{noStore=true}
+}
+function restoreConfig(k,o){
+ let v=defaults(k)
+ if(!o||o.id!==k||!Array.isArray(o.words))return v
+ let fields=['x','x2','y','y2','scale','w','h','delay']
+ for(let a of fields)if(Number.isFinite(o[a]))v[a]=Math.round(Math.min(1000,Math.max(0,+o[a])))
+ v.w=Math.min(90,Math.max(10,v.w));v.h=Math.min(65,Math.max(5,v.h));v.scale=Math.min(160,Math.max(40,v.scale));v.delay=Math.min(68,Math.max(15,v.delay))
+ if(['wide','tall','poster'].includes(o.format))v.format=o.format
+ if(Array.from(id('duration').options).some(a=>+a.value===o.dur))v.dur=o.dur
+ if(typeof o.accent==='string'&&/^#[a-f0-9]{6}$/i.test(o.accent))v.accent=o.accent
+ v.words=v.words.map((word,i)=>typeof o.words[i]==='string'?Array.from(o.words[i]).slice(0,maxChars(k,i)).join(''):word)
+ return v
+}
+function maxChars(k,i){
+ if(k==='hands')return i%2?5:6
+ if(k==='keys')return i?12:15
+ if(k==='badge')return i?12:7
+ if(k==='spot')return 15
+ if(k==='budget'||k==='compare')return i===snippets[k].fields.length-1?5:19
+ return 22
+}
+function syncTime(){
+ const frames=cfg.dur*30
+ cursor=Math.min(frames-1,Math.round(tl.time()*30));id('time').textContent=fmt(cursor/30)+' / '+fmt(cfg.dur)
+ id('scrub').value=cursor
+}
+function cueBg(){
+ if(!bgVid.hidden&&bgVid.readyState>0){
+  let pos=Math.min(Math.max(0,bgVid.duration-.033),+id('begin').value+cursor/30)
+  if(Number.isFinite(pos))bgVid.currentTime=pos
+ }
+}
+function pause(){
+ playing=false;tl?.pause();id('play').textContent='播放';bgVid.pause()
+}
+function locate(f){
+ pause();cursor=Math.max(0,Math.min(cfg.dur*30-1,Math.round(f)))
+ tl.time(cursor/30,false)
+ if(cursor===0)motion(cv,cfg,0)
+ syncTime();cueBg()
+}
+function run(fromZero=false){
+ if(exporting)return
+ if(playing&&!fromZero){pause();return}
+ if(!validate())return
+ if(fromZero||cursor>=cfg.dur*30-1||!id('frame').dataset.played)locate(0)
+ id('frame').dataset.played=1
+ playing=true;id('play').textContent='暂停';tl.timeScale(+id('speed').value)
+ if(!bgVid.hidden){bgVid.playbackRate=+id('speed').value;bgVid.play().catch(()=>{})}
+ tl.play()
+}
+function syncRanges(){
+ for(let el of all('[data-prop]')){
+  let k=el.dataset.prop;el.value=cfg[k];id('o-'+k).textContent=k==='delay'?fmt(cfg.dur*cfg.delay/100)+'s':cfg[k]+'%'
+ }
+ all('[data-hand]').forEach(e=>e.classList.toggle('active',hand===e.dataset.hand))
+}
+function changes(position=cursor){
+ pause();fit();syncRanges()
+ id('frame').style.aspectRatio=dim(cfg.format).join(' / ')
+ id('window').classList.toggle('portrait',cfg.format!=='wide')
+ tl=initTrack(cv,cfg,root)
+ tl.eventCallback('onUpdate',syncTime)
+ tl.eventCallback('onComplete',()=>{pause();locate(cfg.dur*30-1)})
+ id('scrub').max=Math.round(cfg.dur*30)-1;locate(position);id('notice').hidden=true;validate();remember()
+}
+function ranges(){
+ let isHands=cfg.id==='hands',spot=cfg.id==='spot',s=shift()
+ id('selecthand').hidden=!isHands
+ id('ranges').innerHTML=slider(isHands?(s?'右牌横向':'左牌横向'):'横向位置','x'+s,0,100)+slider(isHands?(s?'右牌纵向':'左牌纵向'):'纵向位置','y'+s,0,100)+slider(spot?'题签大小':'整体大小','scale',40,160)+(isHands?slider('右牌起点','delay',15,68):'')+(spot?slider('亮窗宽度','w',10,90)+slider('亮窗高度','h',5,65):'')
+ syncRanges()
+}
+function pick(k,override=null){
+ if(typeof k!=='string'||!Object.hasOwn(snippets,k)||exporting)return
+ pause();id('sound').pause()
+ let o=null;try{o=JSON.parse(localStorage.getItem(entryKey+k)||'null')}catch{}
+ cfg=restoreConfig(k,override||saved[k]||o)
+ hand='a';const p=snippets[k]
+ id('title').textContent=p.name;id('desc').textContent=p.summary
+ id('tabs').innerHTML=Object.entries(snippets).map(([key,it])=>`<button data-key="${key}" class="${key===k?'active':''}"><small>${it.ref}</small>${it.name}</button>`).join('')
+ id('fields').innerHTML=p.fields.map((v,i)=>`<label class="${(k==='type'||(p.fields.length%2===1&&i===0)||i===0&&k==='budget')?'lead':''}">${v}<input type="text" data-word="${i}" maxlength="${maxChars(k,i)}" autocomplete="off"></label>`).join('')
+ all('[data-word]').forEach((e,i)=>e.value=cfg.words[i])
+ id('format').value=cfg.format;id('accent').value=cfg.accent;id('accent').parentElement.hidden=k==='hands';id('duration').value=cfg.dur
+ id('tiptitle').textContent=p.ref+' · '+p.name;id('tiptext').textContent=p.note
+ id('study').href='../index.html#'+p.ref
+ id('sound').src=id('soundsave').href='sfx/'+p.sound+'.wav';id('listen').textContent='试听 '+p.sound
+ id('prores').href='previews/'+k+'.jpg'
+ id('hint').textContent=k==='hands'?'先选左牌，再点一下左手上方。右牌也这样设置。点在牌的中心位置，底片只供预览。':'在预览上点一下可移动动效。底片只供试摆，不会进入导出文件。'
+ ranges();delete id('frame').dataset.played;changes(Math.round(cfg.dur*30*.815))
+ try{history.replaceState(null,'','#'+k)}catch{}
+}
+function fileName(){return '动效_'+snippets[cfg.id].ref+'_'+snippets[cfg.id].name+'_'+cv.width+'x'+cv.height}
+function saveBlob(blob,name,notice=true){
+ if(lastURL)URL.revokeObjectURL(lastURL)
+ lastURL=URL.createObjectURL(blob)
+ let node=document.createElement('a');node.download=name;node.href=lastURL;node.textContent='再下载一次';node.style.fontWeight=650
+ id('notice').replaceChildren(document.createTextNode('已生成 '+(blob.size/1048576).toFixed(2)+' MB　'),node);id('notice').hidden=!notice
+ node.click()
+}
+function msg(m){let n=id('notice');n.hidden=false;n.textContent=m}
+function busy(flag){
+ exporting=flag;id('work').hidden=!flag;id('abort').disabled=false
+ for(let n of all('button:not(#abort),input,select'))n.disabled=flag
+ if(!flag)validate()
+}
+async function output(type){
+ if(exporting||!validate())return
+ let last=cursor;pause();busy(true);abortFlag=false
+ let frames=[],max=Math.round(cfg.dur*30),pr=document.querySelector('progress')
+ pr.value=0;pr.max=max;id('notice').hidden=true
+ try{
+  for(let i=0;i<max;i++){
+   if(abortFlag)throw new Error('已取消导出。')
+   tl.time(i/30,false);if(!i)motion(cv,cfg,0)
+   frames.push(await png(cv));pr.value=i+1
+   id('status').textContent='正在写入第 '+(i+1)+' / '+max+' 帧'
+  }
+  if(type==='mov')saveBlob(quicktime(frames,cv.width,cv.height),fileName()+'.mov')
+  else{
+   let files=frames.map((data,i)=>({name:'frames/fx_'+String(i).padStart(4,'0')+'.png',data}))
+   files.push({name:'settings.json',data:utf(JSON.stringify(cfg,null,2))},{name:'打开前读我.txt',data:utf('将 frames 文件夹内的 PNG 作为图像序列导入，按每秒 30 帧，画幅 '+cv.width+' × '+cv.height+'。使用 settings.json 可在改字工具复原参数。底片与音效另配。')})
+   saveBlob(makeZip(files),fileName()+'_PNG.zip')
+  }
+ }catch(e){msg('导出未完成。'+e.message)}
+ finally{busy(false);locate(last)}
+}
+function standalone(){
+ if(exporting||!validate())return
+ let [w,h]=dim(cfg.format),safe=JSON.stringify(cfg).replace(/</g,'\\u003c'),close='</scr'+'ipt>'
+ let style='html,body{background:transparent;margin:0;overflow:hidden}#layer{position:absolute;top:0;left:0;width:'+w+'px;height:'+h+'px;transform-origin:top left}canvas{display:block;width:100%;height:100%}'
+ let html=`<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${snippets[cfg.id].name}</title><style>${style}</style><body><div id="layer" data-composition-id="talk-fx" data-width="${w}" data-height="${h}" data-duration="${cfg.dur}"><canvas id="copy" width="${w}" height="${h}"></canvas></div><script>${id('draw').textContent}
+const settings=${safe},root=document.getElementById('layer'),track=initTrack(document.getElementById('copy'),settings,root)
+function fit(){root.style.transform='scale('+Math.min(innerWidth/${w},innerHeight/${h})+')'}
+if(window.top===window.self){fit();addEventListener('resize',fit);track.play();document.body.onclick=()=>track.restart()}
+${close}</body></html>`
+ saveBlob(new Blob([html],{type:'text/html;charset=utf-8'}),fileName()+'.html')
+}
+function removeBG(){
+ bgVid.pause();bgVid.hidden=id('bgImage').hidden=true;id('bgImage').removeAttribute('src');bgVid.removeAttribute('src');bgVid.load()
+ if(backgroundUrl)URL.revokeObjectURL(backgroundUrl)
+ backgroundUrl='';id('remove').hidden=true;id('chooseTime').hidden=true;id('begin').value=0;id('beginValue').textContent='0.00'
+}
+function init(){
+ id('duration').innerHTML=[1,1.5,2,2.5,3,3.5,4,4.5,5,6,7,8].map(n=>`<option value="${n}">${n} 秒</option>`).join('')
+ let k=location.hash.slice(1);pick(Object.hasOwn(snippets,k)?k:'flow')
+ id('tabs').addEventListener('click',e=>{let b=e.target.closest('[data-key]');if(b)pick(b.dataset.key)})
+ window.addEventListener('hashchange',()=>{const k=location.hash.substring(1);if(k!==cfg.id&&Object.hasOwn(snippets,k))pick(k)});id('play').onclick=()=>run();id('restart').onclick=()=>run(true)
+ id('scrub').oninput=e=>{id('frame').dataset.played=1;locate(+e.target.value)}
+ id('speed').onchange=e=>{tl.timeScale(+e.target.value);bgVid.playbackRate=+e.target.value}
+ id('fields').oninput=e=>{let a=e.target.dataset.word;if(a!=null){cfg.words[+a]=e.target.value;changes(Math.round(cfg.dur*30*.82))}}
+ id('ranges').oninput=e=>{let k=e.target.dataset.prop;if(k){cfg[k]=+e.target.value;changes(k==='delay'?Math.round(cfg.dur*30*.83):cursor)}}
+ id('selecthand').onclick=e=>{if(e.target.dataset.hand){hand=e.target.dataset.hand;ranges()}}
+ id('align').onclick=e=>{let k=e.target.dataset.pos;if(k){let h=shift();if(k==='top')cfg['y'+h]=9;else cfg['x'+h]=k==='left'?10:k==='right'?90:50;changes()}}
+ id('frame').onclick=e=>{if(exporting)return;const v=e.currentTarget,s=shift();cfg['x'+s]=100*e.offsetX/v.clientWidth;cfg['y'+s]=100*e.offsetY/v.clientHeight;changes(cursor<3||cursor>cfg.dur*29?Math.round(cfg.dur*24):cursor)}
+ id('format').onchange=e=>{cfg.format=e.target.value;changes()};id('accent').oninput=e=>{cfg.accent=e.target.value;changes()}
+ id('duration').onchange=e=>{let t=cursor/cfg.dur;cfg.dur=+e.target.value;changes(Math.round(t*cfg.dur))}
+ id('reset').onclick=()=>pick(cfg.id,defaults(cfg.id))
+ id('listen').onclick=()=>{let s=id('sound');s.currentTime=0;s.play().catch(()=>msg('请单独打开声音文件。'))}
+ id('mov').onclick=()=>output('mov');id('zip').onclick=()=>output('zip')
+ id('abort').onclick=()=>{abortFlag=true;id('abort').disabled=true}
+ id('keyshot').onclick=async()=>{if(!validate())return;pause();if(cursor===0){msg('第一帧全透明，请移动进度条后再导出。');return}
+  saveBlob(new Blob([await png(cv)],{type:'image/png'}),fileName()+'_'+String(cursor).padStart(4,'0')+'.png')}
+ id('save').onclick=()=>saveBlob(new Blob([JSON.stringify(cfg,null,2)],{type:'application/json'}),fileName()+'.json')
+ id('html').onclick=e=>{e.preventDefault();standalone()}
+ id('restore').onchange=async e=>{try{let file=e.target.files[0];if(!file||file.size>1e5)throw Error()
+ let obj=JSON.parse(await file.text());if(typeof obj.id!=='string'||!Object.hasOwn(snippets,obj.id)||!Array.isArray(obj.words))throw Error()
+ pick(obj.id,obj);msg('已恢复参数。')}catch{msg('请选择本工具导出的参数 JSON 文件。')}finally{e.target.value=''}}
+ id('background').onchange=e=>{id('frame').className='frame '+e.target.value}
+ id('remove').onclick=removeBG;id('begin').oninput=()=>{pause();id('beginValue').textContent=fmt(+id('begin').value);cueBg()}
+ id('bg').onchange=e=>{
+  let f=e.target.files[0];if(!f)return;pause();removeBG();backgroundUrl=URL.createObjectURL(f);id('remove').hidden=false
+  if(f.type.startsWith('video/')||/\.(mov|mp4|webm|m4v)$/i.test(f.name)){
+   bgVid.onloadedmetadata=()=>{id('begin').max=Math.max(0,bgVid.duration-.05);id('chooseTime').hidden=false;cueBg()}
+   bgVid.hidden=false;bgVid.src=backgroundUrl
+  }else{id('bgImage').hidden=false;id('bgImage').src=backgroundUrl}
+  id('bgImage').onerror=bgVid.onerror=()=>{if(backgroundUrl){removeBG();msg('此底片格式无法预览，请选常见视频或图片。')}}
+  e.target.value=''
+ }
+ window.onkeydown=e=>{if(exporting||e.target.closest('input,select,button,a'))return;if(e.key===' '){e.preventDefault();run()}if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();locate(cursor+(e.key==='ArrowRight'?1:-1))}}
+}
+init()
+</script></body></html>
